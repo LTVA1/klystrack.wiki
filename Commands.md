@@ -6,6 +6,8 @@ The commands are interchangeable between the track commands and the program comm
 
 The commands generally follow a pattern: the first two digits tell the action and the next two are the parameter(s) for the command.
 
+Commands that are only in klystrack-plus are marked with 🔴.
+
 _`xx`, `yy` = parameter to command_
 
 | **Command** | **Description** |
@@ -16,8 +18,8 @@ _`xx`, `yy` = parameter to command_
 | `02xx` | portamento down |
 | `03xx` | slide to note with speed xx |
 | `04xy` | vibrato with speed of x and depth of y |
-| `24xy` | tremolo with speed of x and depth of y |
-| `25xy` | PWM with speed of x and depth of y |
+| `24xy` 🔴 | tremolo with speed of x and depth of y |
+| `25xy` 🔴 | PWM with speed of x and depth of y |
 | `07xx`  | pulse width down |
 | `08xx` | pulse width up |
 | `09xx` | set pulse width |
@@ -32,7 +34,7 @@ _`xx`, `yy` = parameter to command_
 | `0ebx` | fine fade volume up by x |
 | `0ecx` | set volume to zero on tick x (note cut) |
 | `0edx` | start playing current note on tick x (note delay) |
-| `0eex` | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
+| `0eex` 🔴 | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
 | `0fxy` | set play speeds to x and y. if x is 0, set both to y |
 | `10xy` | set external arpeggio notes (used with 00f0 and 00f1 in the program) |
 | `11xx` | portamento up by one semitone |
@@ -63,7 +65,7 @@ _`xx`, `yy` = parameter to command_
 | `5xxx` | start wavetable sample at offset xxx (0-fff) |
 | `6xxx` | set fine cutoff frequency (0-fff) |
 | `7dxx` | restart instument program |
-| `8xxx` | set pulse width (fine) |
+| `8xxx` 🔴 | set pulse width (fine) |
 | `7c00` | trigger release |
 | `fd00` | loop begin |
 | `fexx` | loop to previous "fd00" xx times |
