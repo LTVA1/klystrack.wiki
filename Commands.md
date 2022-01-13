@@ -51,6 +51,7 @@ _`xx`, `yy` = parameter to command_
 | `29xx` | set cutoff |
 | `2axx` | set resonance |
 | `2bxx` | set filter type |
+| `0e3x` 🔴 | set filter slope |
 | `2cxx` | combined set filter cutoff and type (0x00..0x7F = lowpass, 0x80..0xFF = highpass, similar to AHX command 4xx) |
 | `2dxx` | jump to the end of the current pattern |
 | `33xx` | set FM modulator volume (level of modulation) |
