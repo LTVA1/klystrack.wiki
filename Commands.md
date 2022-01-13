@@ -69,6 +69,9 @@ _`xx`, `yy` = parameter to command_
 
 The volume column can be used to trigger some commands in addition to setting the volume.
 
-| Dx | Fade volume down (same as command `0a0x` |
+| Dx | Fade volume down (same as command `0a0x`) |
 |:---|:-----------------------------------------|
-| Ux | Fade volume up (same as command `0ax0` |
+| Ux | Fade volume up (same as command `0ax0`) |
+| Rx | Fade panning right |
+| Lx | Fade panning left |
+| Px | Set panning (8 is center, F is right, 0 is left) |
