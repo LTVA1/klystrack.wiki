@@ -53,7 +53,7 @@ _`xx`, `yy` = parameter to command_
 | `2dxx` | jump to the end of the current pattern |
 | `33xx` | set FM modulator volume (level of modulation) |
 | `340x` | set FM feedback |
-| `35xy` | set FM multiplier (x divides frequency, y multiplies) |
+| `35xy` | set FM multiplier (x multiplies frequency, y divides) |
 | `36xx` | set FM wave |
 | `31xx` | slide buzz tuning up |
 | `32xx` | slide buzz tuning down |
