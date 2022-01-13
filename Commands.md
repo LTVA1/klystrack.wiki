@@ -61,7 +61,7 @@ _`xx`, `yy` = parameter to command_
 | `39xx` | set buzz finetune (0x80 = 0, 0x00 = -128, 0xff = 127) |
 | `3axx` | set buzz semitune (0x80 = 0, 0x00 = -128, 0xff = 127) |
 | `5xxx` | start wavetable sample at offset xxx (0-fff) |
-| `6xxx` | set fine cutoff frequency (0-7ff) |
+| `6xxx` | set fine cutoff frequency (0-fff) |
 | `7dxx` | restart instument program |
 | `8xxx` | set pulse width (fine) |
 | `fc00`/`7c00` | trigger release |
