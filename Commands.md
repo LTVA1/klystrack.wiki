@@ -26,6 +26,7 @@ _`xx`, `yy` = parameter to command_
 | `0axy` | Fade volume up by x, down by y |
 | `0b0x` | set waveform (1 = noise, 2 = pulse, 4 = triangle, 8 = saw, 9 = 1 + 8 = noise + saw etc.) |
 | `0cxx` | set volume |
+| `37xx` 🔴 | Set volume key scaling level (00 = off) |
 | `0dxx` | jump to pattern position xx (in current pattern only), makes pattern looping possible |
 | `0e1x` | fine portamento up by x |
 | `0e2x` | fine portamento down by x |
