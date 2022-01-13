@@ -64,7 +64,7 @@ _`xx`, `yy` = parameter to command_
 | `6xxx` | set fine cutoff frequency (0-fff) |
 | `7dxx` | restart instument program |
 | `8xxx` | set pulse width (fine) |
-| `fc00`/`7c00` | trigger release |
+| `7c00` | trigger release |
 | `fd00` | loop begin |
 | `fexx` | loop to previous "fd00" xx times |
 | `ffxx` | go to step xx |
