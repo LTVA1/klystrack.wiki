@@ -4,7 +4,7 @@
 
   * Simple [song editor](PatternEditor.md) familiar to anyone who has ever used a tracker with features from more refined sequencers
   * Standard editing features such as [clipboard](Clipboard.md) and [undo](Undo.md)
-  * [Sound synthesis](InstrumentEditor.md), no samples required
+  * [Sound synthesis](InstrumentEditor.md), no samples required (but you can use them too)
   * [Wavetable](Wavetable.md) for combining sampled sound and sound synthesis
   * Waveform generator for generating custom waveforms
   * [Instrument programs](InstrumentEditor#Instrument_program.md) suitable for arpeggio or more complex patches
