@@ -71,13 +71,12 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `3axx` | set buzz semitune (0x80 = 0, 0x00 = -128, 0xff = 127) |
 | `5xxx` | start wavetable sample at offset xxx (0-fff) |
 | `6xxx` | set fine cutoff frequency (0-fff) |
-| `7dxx` | restart instument program |
+| `7dxx` | restart instrument program |
 | `8xxx` 🔴 | set pulse width (fine) |
 | `7c00` | trigger release |
 | `fd00` | loop begin |
 | `fexx` | loop to previous "fd00" xx times |
 | `ffxx` | go to step xx |
-| `fffd` | trigger note release |
 | `fffe` | nop (no operation) |
 | `ffff` | end program |
 
