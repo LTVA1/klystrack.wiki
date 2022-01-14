@@ -28,6 +28,10 @@ Triggering the note resets the oscillators.
 
 This flips the vibrato bit, i.e. the vibrato bit is considered to be on except if the bit is set in the track data.
 
+### Enable tremolo ###
+
+This flips the tremolo bit, i.e. the tremolo bit is considered to be on except if the bit is set in the track data.
+
 ### Set pulse width ###
 
 Resets the pulse width to the pulse width parameter when a note is triggered.
@@ -42,15 +46,17 @@ If enabled, this instrument will output to the chain set by FX BUS (see below.)
 
 ## Waveform ##
 
-PUL, SAW, TRI and NOI select pulse (a.k.a. square wave), sawtooth, triangle and noise waveforms, respectively. If multiple forms are selected, they are ANDed to form a combination.
+PUL, SAW, TRI and NOI select pulse (a.k.a. square wave), sawtooth, triangle and noise waveforms, respectively. If multiple forms are selected, they are bitwise ANDed to form a combination. You can change osc. mix mode to have different mixing.
 
-The PW parameter controls the pulse width (duty cycle) of the pulse wave. 7FF is a symmetric square wave and 0 is no wave at all. Generally, the higher the value, the deeper the sound is and small values produce a thin sound.
+The PW parameter controls the pulse width (duty cycle) of the pulse wave. 7FF is a symmetric square wave and 0 is no wave at all. 0x900 sounds like 0x700, 0xf00 like 0x100 etc. Generally, the higher the value, the deeper the sound is and small values produce a thin sound.
 
 Triangle wave is an approximation of a sine wave. It's useful for soft sounds.
 
+Sawtooth makes a sound that is in between of square wave and triangle wave.
+
 The noise waveform can be controlled with the METAL flag which makes the noise values loop, in effect producing audible ringing when the played frequency is high enough. Refer to the cowbell example instrument.
 
-Using the 1/4th switch, it is possible to make the pitch two octaves lower (original frequency divided by four). This is so that there is more low range, in effect this makes the lowest pitch `C--2` (`C-0` minus two octaves.)
+Using the 1/4th switch, it is possible to make the pitch two octaves lower (original frequency divided by four). This is so that there is more low range, in effect this makes the lowest pitch `C--2` (`C-0` minus two octaves.) Can be useful for hard sync and ring mod things.
 
 ## Wavetable ##
 
@@ -101,6 +107,12 @@ Program period specifies how many ticks does it take for the program to advance 
 VIB modulates instrument pitch at the set speed (VIB.S) and depth (VIB.D) if the vibrato bit is set in the track data or if the VIB flag is set for the instrument (which inverses the bit). V.DEL sets the delay time it takes for the vibrato depth to rise to the full depth (useful for "auto" vibrato). VIB.SH sets the vibrato shape, available waveforms are sine wave, ramp up, ramp down, pulse and cyclic random values.
 
 Vibrato can also be achieved with a little program that uses the portamento commands (01xx and 02xx) to modulate the played note.
+
+### Tremolo ###
+
+Tremolo modulates volume of playing instrument. You can select speed, shape and depth of modulation. FF depth means that volume will swing between 0 and twice the current instrument volume.
+
+Also can be achieved with volfadeup and volfadedn commands. 
 
 ### Pulse width modulation ###
 
