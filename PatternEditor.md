@@ -6,24 +6,25 @@ Basically, each pattern is a queue of notes and parameters.
 
 ```
      instrument
-note |  ______ legato, slide, vibrato, tremolo
- |   | ||||
-C-4 00 LSVT 0000 <--- track command
+     |  volume
+note |  |  ______ legato, slide, vibrato, tremolo
+ |   |  | ||||
+C-4 00 80 LSVT 0000 <--- track command
 ```
 
 If a note is set for a pattern step, a new note will be played when the player position hits the row. The instrument column tells which instrument to use. The note will continue to play until the volume is set to zero, the envelope fades out or a note-off command (key `1`) is encountered in the note column.
 
-The legato, slide and vibrato columns (set with `1`) tell klystrack to enable vibrato or slide from the previously played note. Note that enabling slide without legato will still trigger the note (it will simply start from the previous note and slide to the new pitch), the envelope will be set to attack phase. With legato, the slide will audibly continue from the previous pitch and volume. The slide and vibrato can also be enabled using a [command](Command.md).
+The legato, slide, vibrato and tremolo columns (set with `1`) tell klystrack to enable vibrato, tremolo or slide from the previously played note. Note that enabling slide without legato will still trigger the note (it will simply start from the previous note and slide to the new pitch), the envelope will be set to attack phase. With legato, the slide will audibly continue from the previous pitch and volume. The slide, vibrato and tremolo can also be enabled using a [command](Command.md).
 
 The [track commands](Commands.md) modify the sound with effects like portamento, vibrato or volume fade. A command doesn't need a note or instrument set, the following first triggers a note and does a pitch bend down while triggering key release:
 
 ```
-A-3 00 ... 0000
-... .. ... 0000
-... .. ... 0000
-... .. ... 0220
---- .. ... 0220
-... .. ... 0240
+A-3 00 .. .... 0000
+... .. .. .... 0000
+... .. .. .... 0000
+... .. .. .... 0220
+--- .. .. .... 0220
+... .. .. .... 0240
 ```
 
 The keyboard is arranged so that most of the keys represent a two-row musical keyboard. I.e.:
@@ -46,7 +47,7 @@ As with most trackers, `Space bar` toggles edit mode on and off. This means that
 
 ## Compact mode ##
 
-You can hide columns you do not need by enabling the compact mode. Set the visible channels in `Show > Visible columns`. This is useful if you want to fit more channels on the screen.
+You can hide columns you do not need by enabling the compact mode. Set the visible channels in `Show > Visible columns`. This is useful if you want to fit more channels on the screen. If you disable all additional columns in settings, you will see only note columns on all channels, even on selected one. Great to record screen captures of playing song if song has a lot of channels.
 
 # Multi-pattern editing #
 
@@ -65,13 +66,14 @@ The interpolation automatically fills in command parameters between two values. 
   1. Enter the desired command and starting parameter in the first pattern step
   1. Enter the desired ending parameter on the pattern step you wish the interpolation to end
   1. Select the area including the first and last steps you just edited
-  1. When you press `Ctrl+I`, on all the steps with the same command as on the first step of the selection, the command parameter will be filled with smoothly interpolated values. This means if you e.g. want to interpolate the cutoff with command 6xxx and have Cxx (set volume) and other unrelated commands already in the pattern, only the steps with 6xxx will receive the new parameter. All other commands will be left as they are.
+  1. When you press `Ctrl+I`, on all the steps where aren't other commands it will fill in commands with interpolated parameter. This means if you e.g. want to interpolate the cutoff with command 6xxx and have Cxx (set volume) and other unrelated commands already in the pattern, only the steps with 6xxx or empty ones will receive the new parameter. All other commands will be left as they are.
 
 Consider the following:
 
 ```
 C-4 01 6100 <--- Start selection here
 ... .. 6000
+... .. 0000
 ... .. 0C30
 ... .. 6300 <--- End selection here
 ```
@@ -80,7 +82,8 @@ The result will be something like:
 
 ```
 C-4 01 6000 
-... .. 6100
+... .. 6090
+... .. 6150
 ... .. 0C30
 ... .. 6300 
 ```
