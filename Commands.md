@@ -17,11 +17,11 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `01xx`  | portamento up |
 | `02xx` | portamento down |
 | `03xx` | slide to note with speed xx |
-| `04xy` | vibrato with speed of x and depth of y |
-| `24xy` 🔴 | tremolo with speed of x and depth of y |
-| `25xy` 🔴 | PWM with speed of x and depth of y |
-| `27xy` 🔴 | FM modulator vibrato with speed of x and depth of y |
-| `28xy` 🔴 | FM modulator tremolo with speed of x and depth of y |
+| `04xy` | vibrato with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
+| `24xy` 🔴 | tremolo with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
+| `25xy` 🔴 | PWM with speed of x and depth of y (00 = off) |
+| `27xy` 🔴 | FM modulator vibrato with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
+| `28xy` 🔴 | FM modulator tremolo with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
 | `07xx` | pulse width down |
 | `08xx` | pulse width up |
 | `09xx` | set pulse width |
