@@ -72,7 +72,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `5xxx` | start wavetable sample at offset xxx (0-fff) |
 | `6xxx` | set fine cutoff frequency (0-fff) |
 | `7dxx` | restart instrument program |
-| `8xxx` 🔴 | set pulse width (fine) |
+| `8xxx` 🔴 | set fine pulse width (0-fff) |
 | `7c00` | trigger release |
 | `fd00` | loop begin |
 | `fexx` | loop to previous "fd00" xx times |
