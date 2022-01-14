@@ -10,3 +10,4 @@
 | n00bstar/random | example songs (dr.happy.kt, smp\_dpintro.kt, castlevania.kt) |
 | llyode | example song (Ocean Loader III.kt) |
 | System64 | example song (Magica.kt), ideas, cosine interpolation algorithm |
+| Ravancloak | ideas, theme (Ravancore) | 
