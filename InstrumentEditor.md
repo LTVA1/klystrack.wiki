@@ -176,3 +176,5 @@ Use `Space` to combine the currently selected command with the command that is d
 ```
 
 Note how the second column doesn't follow the leftmost column as it did in the previous examples. This is because some of the commands are no longer executed separately. Also note that the jump is to the number in the _leftmost_ column.
+
+Because of new command system since klystrack-plus v0.8 goto command is automatically united with previous command on first execution to preserve workings of old instruments. Otherwise it introduces 1 tick delay, so it is hard-coded now.
