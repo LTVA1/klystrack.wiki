@@ -20,13 +20,16 @@ _`xx`, `yy` = parameter to command_
 | `04xy` | vibrato with speed of x and depth of y |
 | `24xy` 🔴 | tremolo with speed of x and depth of y |
 | `25xy` 🔴 | PWM with speed of x and depth of y |
-| `07xx`  | pulse width down |
+| `27xy` 🔴 | FM modulator vibrato with speed of x and depth of y |
+| `28xy` 🔴 | FM modulator tremolo with speed of x and depth of y |
+| `07xx` | pulse width down |
 | `08xx` | pulse width up |
 | `09xx` | set pulse width |
 | `0axy` | Fade volume up by x, down by y |
 | `0b0x` | set waveform (1 = noise, 2 = pulse, 4 = triangle, 8 = saw, 9 = 1 + 8 = noise + saw etc.) |
 | `0cxx` | set volume |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
+| `38xx` 🔴 | Set FM modulator volume key scaling level (00 = off) |
 | `0dxx` | jump to pattern position xx (in current pattern only), makes pattern looping possible |
 | `0e1x` | fine portamento up by x |
 | `0e2x` | fine portamento down by x |
