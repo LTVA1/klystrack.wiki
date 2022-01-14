@@ -30,6 +30,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0cxx` | set volume |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
 | `38xx` 🔴 | Set FM modulator volume key scaling level (00 = off) |
+| `3cxx` 🔴 | Set envelope key scaling level (00 = off) |
+| `3dxx` 🔴 | Set FM modulator envelope key scaling level (00 = off) |
 | `0dxx` | jump to pattern position xx (in current pattern only), makes pattern looping possible |
 | `0e1x` | fine portamento up by x |
 | `0e2x` | fine portamento down by x |
