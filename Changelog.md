@@ -1,4 +1,4 @@
-_**Note:** Only significant changes and new features are listed here._
+_**Note:** Only significant changes and new features are listed here. To see what was added in klystrack-plus see releases._
 
 See [the road map](RoadMap.md) for future plans.
 
