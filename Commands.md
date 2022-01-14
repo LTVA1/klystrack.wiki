@@ -8,7 +8,7 @@ The commands generally follow a pattern: the first two digits tell the action an
 
 Commands that are only in klystrack-plus are marked with 🔴.
 
-_`xx`, `yy` = parameter to command_
+_`xx`, `yy`, `zz` = parameter to command_
 
 | **Command** | **Description** |
 |:------------|:----------------|
