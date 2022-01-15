@@ -130,7 +130,7 @@ This flag disables restarting of the instrument program when a note is triggered
 
 ### Key scaling ###
 
-Allows you to have more naturally sounding instruments. Volume key scaling means that if note is higher (than instrument base note), the volume will be lower, so preserved volume should stay the same (if you have good headphones of course which do not amplify or suppress some frequencies). If note is lower, volume is higher. Envelope key scaling shortens attack, decay and release if note if higher than base note and makes them longer if note is lower than base note. Think of it as a piano simulator: you've probably noticed that if you press rightmost key, you have very short burst of high-pitch sound, but if you press leftmost and hold it, you have very long sound. You can control degree of these key scalings by corresponding "Level" parameters.
+Allows you to have more naturally sounding instruments. Volume key scaling means that if note is higher (than instrument base note), the volume will be lower, so perceived volume should stay the same (if you have good headphones of course which do not amplify or suppress some frequencies). If note is lower, volume is higher. Envelope key scaling shortens attack, decay and release if note if higher than base note and makes them longer if note is lower than base note. Think of it as a piano simulator: you've probably noticed that if you press rightmost key, you have very short burst of high-pitch sound, but if you press leftmost and hold it, you have very long sound. You can control degree of these key scalings by corresponding "Level" parameters.
 
 # Instrument program #
 
