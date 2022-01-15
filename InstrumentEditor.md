@@ -164,6 +164,10 @@ And the track data:
 C-4 00 ... 0047
 ```
 
+**Tip:** If you want to play 2-note or 3-note chord, you can do it by checking "Multiosc." checkbox and having 00xy command in pattern. You don't need anything in instrument program then, and by inputting 0047 with C-4 note you will have C major chord. Filters, envelopes and other settings affect all three "subchannels" playing the chord.
+
+By that you can use only 1 channel for pads and any other chords, which is veeery cool.
+
 **Tip:** A handy way to debug instrument programs is to set the program period (execution speed) to 10 or more and then pay attention to the little marker that shows current program tick. That way you'll notice if e.g. a jump doesn't point to the correct command.
 
 ## Combining commands ##
