@@ -167,12 +167,12 @@ C-4 00 ... 0047
 Use `Space` to combine the currently selected command with the command that is directly below it. This means klystrack sees the combined commands as one, meaning they are executed at the same time.
 
 ```
-00 00 000C ,   set arpeggio note to +12 semitones  (press Space here)
-01    0918 '   set PW
-02 01 0000 ,   set arpeggio note to +0 semitones   (press Space here)  <--,
+00 00 000C ╮   set arpeggio note to +12 semitones  (press Space here)
+01    0918 ╯   set PW
+02 01 0000 ╮   set arpeggio note to +0 semitones   (press Space here)  <--╮
 03    0102 |   portamento up by 2/256 semitones    (press Space here)     |
-04    0710 '   PW down by 10                                              |
-05 02 FF02     jump to location 02 ---------------------------------------'
+04    0710 ╯   PW down by 10                                              |
+05 02 FF02     jump to location 02 ---------------------------------------╯
 ```
 
 Note how the second column doesn't follow the leftmost column as it did in the previous examples. This is because some of the commands are no longer executed separately. Also note that the jump is to the number in the _leftmost_ column.
