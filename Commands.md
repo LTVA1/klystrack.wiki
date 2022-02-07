@@ -54,7 +54,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `1cxx` | set channel volume, works similar to 0cxx |
 | `1dxx` | set global volume, works similar to 0cxx |
 | `1fxx` | set play rate to xx (0x00XX in klystrack-plus) |
-| `1fxx` 🔴 | set play rate higher byte to xx (0xXX00). Note that rate is capped at 44100 so if your desired value is bigger it won't be set. |
+| `43xx` 🔴 | set play rate higher byte to xx (0xXX00). Note that rate is capped at 44100 so if your desired value is bigger it won't be set. |
 | `21xx` | filter cutoff up |
 | `22xx` | filter cutoff down |
 | `29xx` | set cutoff |
