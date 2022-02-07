@@ -42,6 +42,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0edx` | start playing current note on tick x (note delay) |
 | `0eex` 🔴 | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
 | `0fxy` | set play speeds to x and y. if x is 0, set both to y |
+| `41xx` 🔴 | set play speed 1 to xx |
+| `42xx` 🔴 | set play speed 2 to xx |
 | `10xy` | set external arpeggio notes (used with 00f0 and 00f1 in the program) |
 | `11xx` | portamento up by one semitone |
 | `12xx` | portamento down by one semitone |
@@ -51,7 +53,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `1axx` | fade global volume, works similar to 0axx |
 | `1cxx` | set channel volume, works similar to 0cxx |
 | `1dxx` | set global volume, works similar to 0cxx |
-| `1fxx` | set play rate to xx |
+| `1fxx` | set play rate to xx (0x00XX in klystrack-plus) |
+| `1fxx` 🔴 | set play rate higher byte to xx (0xXX00). Note that rate is capped at 44100 so if your desired value is bigger it won't be set. |
 | `21xx` | filter cutoff up |
 | `22xx` | filter cutoff down |
 | `29xx` | set cutoff |
