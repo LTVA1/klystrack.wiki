@@ -9,7 +9,7 @@ Basically, each pattern is a queue of notes and parameters.
      |  volume
 note |  |  ______ legato, slide, vibrato, tremolo
  |   |  | ||||
-C-4 00 80 LSVT 0000 <--- track command
+C-4 00 80 LSVT 0000 <--- track command (you can click on arrow button at the top of each pattern track and expand more command columns, up to 8)
 ```
 
 If a note is set for a pattern step, a new note will be played when the player position hits the row. The instrument column tells which instrument to use. The note will continue to play until the volume is set to zero, the envelope fades out or a note-off command (key `1`) is encountered in the note column.
