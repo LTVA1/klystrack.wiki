@@ -81,7 +81,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `fd00` | loop begin |
 | `fexx` | loop to previous "fd00" xx times |
 | `ffxx` | go to step xx |
-| `fffe` | nop (no operation) |
+| `fffe` | nop (no operation). In instrument macro is displayed as `....` |
 | `ffff` | end program |
 
 
@@ -90,8 +90,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 The volume column can be used to trigger some commands in addition to setting the volume.
 
 | Dx | Fade volume down (same as command `0a0x`) |
-|:---|:-----------------------------------------|
 | Ux | Fade volume up (same as command `0ax0`) |
 | Rx | Fade panning right |
 | Lx | Fade panning left |
-| Px | Set panning (8 is center, F is right, 0 is left) |
+| Px | Set panning (around 7-8 is center, F is right, 0 is left) |
