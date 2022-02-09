@@ -89,6 +89,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 
 The volume column can be used to trigger some commands in addition to setting the volume.
 
+| **Command** | **Description** |
+|:------------|:----------------|
 | Dx | Fade volume down (same as command `0a0x`) |
 | Ux | Fade volume up (same as command `0ax0`) |
 | Rx | Fade panning right |
