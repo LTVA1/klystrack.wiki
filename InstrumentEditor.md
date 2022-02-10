@@ -4,7 +4,7 @@ The instrument editor view shows parameters that control the sound synthesis and
 
 # Parameters #
 
-![http://klystrack.googlecode.com/svn/trunk/doc/inst_editor.png](http://klystrack.googlecode.com/svn/trunk/doc/inst_editor.png)
+![https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png](https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png)
 
 ## Attributes ##
 
