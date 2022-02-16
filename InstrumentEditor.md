@@ -60,7 +60,7 @@ Using the 1/4th switch, it is possible to make the pitch two octaves lower (orig
 
 ## Wavetable ##
 
-WAVE is used to associate a [wavetable](Wavetable.md) sample with the instrument. Multiple instruments can share the same sample. OENV overrides the ADSR envelope for the sample, which can be useful when combining samples with the synth. The L flag locks the sample at its base note (set in the wavetable editor), also useful when combining with the synth and using the sample as a attack sound that always plays at the same pitch.
+WAVE is used to associate a [wavetable](Wavetable) sample with the instrument. Multiple instruments can share the same sample. OENV overrides the ADSR envelope for the sample, which can be useful when combining samples with the synth. The L flag locks the sample at its base note (set in the wavetable editor), also useful when combining with the synth and using the sample as a attack sound that always plays at the same pitch.
 
 ## Volume envelope ##
 
