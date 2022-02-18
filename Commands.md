@@ -26,6 +26,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `08xx` | pulse width up |
 | `09xx` | set pulse width |
 | `0axy` | Fade volume up by x, down by y |
+| `4axy` 🔴 | Fade FM modulator volume up by x, down by y |
 | `0b0x` | set waveform (1 = noise, 2 = pulse, 4 = triangle, 8 = saw, 9 = 1 + 8 = noise + saw etc.) |
 | `0cxx` | set volume |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
@@ -38,6 +39,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0e9x` | retrigger note every x tick |
 | `0eax` | fine fade volume down by x |
 | `0ebx` | fine fade volume up by x |
+| `34ax` 🔴 | fine fade FM modulator volume down by x |
+| `34bx` 🔴 | fine fade FM modulator volume up by x |
 | `0ecx` | set volume to zero on tick x (note cut) |
 | `0edx` | start playing current note on tick x (note delay) |
 | `0eex` 🔴 | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
@@ -54,7 +57,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `1cxx` | set channel volume, works similar to 0cxx |
 | `1dxx` | set global volume, works similar to 0cxx |
 | `1fxx` | set play rate to xx (0x00XX in klystrack-plus) |
-| `43xx` 🔴 | set play rate higher byte to xx (0xXX00). Note that rate is capped at 44100 so if your desired value is bigger it won't be set. |
+| `43xx` 🔴 | set play rate higher byte to xx (0xXX00). Note that rate is capped at 44100 so if your desired value (desired higher byte + current lower byte) is bigger it won't be set. |
 | `21xx` | filter cutoff up |
 | `22xx` | filter cutoff down |
 | `29xx` | set cutoff |
@@ -79,6 +82,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `7c00` | trigger release |
 | `4d00` 🔴 | trigger FM carrier release |
 | `4c00` 🔴 | trigger FM modulator release |
+| `0e4x` 🔴 | Set exponential settings (1 is volume, 2 is attack, 4 is decay, 8 is release, if want to set volume and attack do 8 + 1 = 9, if want to disable only decay do 11 etc., these are bits of hex number) |
+| `34cx` 🔴 | Set FM modulator exponential settings (as above) |
 | `fd00` | loop begin |
 | `fexx` | loop to previous "fd00" xx times |
 | `ffxx` | go to step xx |
