@@ -91,7 +91,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `34cx` 🔴 | Set FM modulator exponential settings (as above) |
 | `fd00` ⬤ | loop begin |
 | `fexx` ⬤ | loop to previous "fd00" xx times |
-| `ffxx` ⬤ | go to step xx |
+| `ffxx` ⬤ | go to step xx (leftmost number column in instrument macro) |
 | `fffe` ⬤ | nop (no operation). In instrument macro is displayed as `....` |
 | `ffff` ⬤ | end program |
 
