@@ -7,7 +7,7 @@ CYD chip has 64 channels, al equal in functionality. Every chip has 1KB (1024) o
 All registers are readable. Unused registers always return `0`. `*` means that bit(s) go unused.
 
 |===
-| **Address** | **Bits:** `0` |  `1` | `2` | `3` | `4` | `5` | `6` | `7` |
+| **Address** | **Bits:** `7` |  `6` | `5` | `4` | `3` | `2` | `1` | `0` |
 | `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR |
 | `$0001` 4+^| POKEY LFSR mode 4+^| Pulse width MSBs |
 | `$0002` 8+^| Pulse width lower byte |
