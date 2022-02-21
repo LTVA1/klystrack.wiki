@@ -8,7 +8,7 @@ All registers are readable. Unused registers always return `0`.
 |===
 | **Address** | **Bits:** `0` |  `1` | `2` | `3` | `4` | `5` | `6` | `7` |
 | `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR |
-| `$0001` 4+| POKEY LFSR mode |  |  |  |
+| `$0001` 4+^.^| POKEY LFSR mode |  |  |  |
 | `$0002` |  |  |  |  |  |  |  |  |
 | `$0003` |  |  |  |  |  |  |  |  |
 | `$0004` |  |  |  |  |  |  |  |  |
