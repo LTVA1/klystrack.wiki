@@ -1,0 +1,29 @@
+This is a fictional chip regitsers map. CYD comes from the name of klystrack sound engine.
+
+## Chip
+
+CYD chip has 64 channels, al equal in functionality. Every chip has 1KB (1024) of 8-bit hardware registers. Chip connects to the main control device of your choice via 8-bit data bus and 16-bit address bus. Channels' registers banks come one after another. The last 4 registers (e.g. `$3FC-$3FF` for channel 0) contain output of that channel in `Sint32` variable form. Registers `$FFF7-$FFFB` contain overall output data from all channels in the same format.
+
+All registers are readable. Unused registers always return `0`.
+|===
+| **Address** | **Bits:** `0` |  `1` | `2` | `3` | `4` | `5` | `6` | `7` |
+| `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR |
+|===
+
+| `$0001` |  |  |  |  |  |  |  |  |
+| `$0002` |  |  |  |  |  |  |  |  |
+| `$0003` |  |  |  |  |  |  |  |  |
+| `$0004` |  |  |  |  |  |  |  |  |
+| `$0005` |  |  |  |  |  |  |  |  |
+| `$0006` |  |  |  |  |  |  |  |  |
+| `$0007` |  |  |  |  |  |  |  |  |
+| `$0008` |  |  |  |  |  |  |  |  |
+| `$0009` |  |  |  |  |  |  |  |  |
+| `$000A` |  |  |  |  |  |  |  |  |
+| `$000B` |  |  |  |  |  |  |  |  |
+| `$000C` |  |  |  |  |  |  |  |  |
+| `$000D` |  |  |  |  |  |  |  |  |
+| `$000E` |  |  |  |  |  |  |  |  |
+| `$000F` |  |  |  |  |  |  |  |  |
+
+`| `$0000` |  |  |  |  |  |  |  |  |`
