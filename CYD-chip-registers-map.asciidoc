@@ -4,21 +4,22 @@ This is a fictional chip regitsers map. CYD comes from the name of klystrack sou
 
 CYD chip has 64 channels, al equal in functionality. Every chip has 1KB (1024) of 8-bit hardware registers. Chip connects to the main control device of your choice via 8-bit data bus and 16-bit address bus. Channels' registers banks come one after another. The last 4 registers (e.g. `$3FC-$3FF` for channel 0) contain output of that channel in `Sint32` variable form. Registers `$FFF7-$FFFB` contain overall output data from all channels in the same format.
 
-All registers are readable. Unused registers always return `0`.
+All registers are readable. Unused registers always return `0`. `*` means that bit(s) go unused.
+
 |===
 | **Address** | **Bits:** `0` |  `1` | `2` | `3` | `4` | `5` | `6` | `7` |
 | `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR |
-| `$0001` 4+^.^| POKEY LFSR mode |  |  |  |
-| `$0002` |  |  |  |  |  |  |  |  |
-| `$0003` |  |  |  |  |  |  |  |  |
-| `$0004` |  |  |  |  |  |  |  |  |
-| `$0005` |  |  |  |  |  |  |  |  |
-| `$0006` |  |  |  |  |  |  |  |  |
-| `$0007` |  |  |  |  |  |  |  |  |
-| `$0008` |  |  |  |  |  |  |  |  |
-| `$0009` |  |  |  |  |  |  |  |  |
-| `$000A` |  |  |  |  |  |  |  |  |
-| `$000B` |  |  |  |  |  |  |  |  |
+| `$0001` 4+^| POKEY LFSR mode 4+^| Pulse width MSBs |
+| `$0002` 8+^| Pulse width lower byte |
+| `$0003` | Lock noise pitch 7+^| Noise note (only if `Lock noise pitch` is set to `1`) |
+| `$0004` | Enable sample | Lock oscillators to base note | Lock sample to base note | Sample: override volume envelope | Enable relative volume 3+^| Oscillators' mix mode |
+| `$0005` | Enable filter 3+^| Filter mode 4+^| Filter cutoff MSBs |
+| `$0006` 8+^| Filter cutoff lower byte |
+| `$0007` 3+^| Filter slope 4+^| Filter resonance | * |
+| `$0008` 5+^| * 3+^| Pitch MSBs |
+| `$0009` 8+^| Pitch higher byte |
+| `$000A` 8+^| Pitch lower byte |
+| `$000B` 8+^| Sample index |
 | `$000C` |  |  |  |  |  |  |  |  |
 | `$000D` |  |  |  |  |  |  |  |  |
 | `$000E` |  |  |  |  |  |  |  |  |
