@@ -39,4 +39,4 @@
 * [Tools used to create klystrack](ToolsUsed)
 
 *Some useless garbage*
-* [CYD (fictional) chip registers map](CydRegMap)
+* [CYD (fictional) chip registers map](CYD-chip-registers-map )
