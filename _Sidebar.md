@@ -37,3 +37,6 @@
 * [Custom key mappings](Keymaps)
 * [How to compile klystrack](HowToCompile)
 * [Tools used to create klystrack](ToolsUsed)
+
+*Some useless garbage*
+* [CYD (fictional) chip registers map](CydRegMap)
