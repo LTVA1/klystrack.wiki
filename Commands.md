@@ -6,7 +6,7 @@ The commands are interchangeable between the track commands and the program comm
 
 The commands generally follow a pattern: the first two digits tell the action and the next two are the parameter(s) for the command.
 
-Commands that are only in klystrack-plus are marked with 🔴. Commands that can be entered only in instrument macro (klystrack) or work only in it but can still be entered (klystrack-plus) are marked with ⬤.
+Commands that are only in klystrack-plus are marked with 🔴. Commands that can be entered only in instrument macro (klystrack) or work only in it but can still be entered in pattern (klystrack-plus) are marked with ⬤.
 
 _`xx`, `yy`, `zz` = parameter to command_
 
