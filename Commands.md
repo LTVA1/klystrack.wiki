@@ -29,6 +29,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0axy` | Fade volume up by x, down by y |
 | `4axy` 🔴 | Fade FM modulator volume up by x, down by y |
 | `0b0x` | set waveform (1 = noise, 2 = pulse, 4 = triangle, 8 = saw, 9 = 1 + 8 = noise + saw etc.) |
+| `0e5x` 🔴 | set noise mode (1 = 1-bit, 2 = metal, 4 = fixed pitch, 6 = 2 + 4 = metal + fixed pitch etc.) |
 | `0cxx` | set volume |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
 | `38xx` 🔴 | Set FM modulator volume key scaling level (00 = off) |
@@ -82,6 +83,12 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `45xx` 🔴 | Wave start point down |
 | `46xx` 🔴 | Wave end point up (further from end) |
 | `47xx` 🔴 | Wave end point down (closer to end) |
+| `4bxx` 🔴 | Same as `5xxx` but for FM modulator. |
+| `70xx` 🔴 | Same as `exxx` but for FM modulator. |
+| `4exx` 🔴 | FM wave start point up |
+| `4fxx` 🔴 | FM wave start point down |
+| `71xx` 🔴 | FM wave end point up (further from end) |
+| `72xx` 🔴 | FM wave end point down (closer to end) |
 | `6xxx` | set fine cutoff frequency (0-fff) |
 | `7dxx` | restart instrument program |
 | `8xxx` 🔴 | set fine pulse width (0-fff) |
