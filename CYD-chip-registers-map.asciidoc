@@ -7,23 +7,23 @@ CYD chip has 64 channels, al equal in functionality. Every chip has 1KB (1024) o
 All registers are readable. Unused registers always return `0`. `*` means that bit(s) go unused.
 
 |===
-| **Address** | **Bits:** `7` |  `6` | `5` | `4` | `3` | `2` | `1` | `0` |
-| `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR |
-| `$0001` 4+^| POKEY LFSR mode 4+^| Pulse width MSBs |
-| `$0002` 8+^| Pulse width lower byte |
-| `$0003` | Lock noise pitch 7+^| Noise note (only if `Lock noise pitch` is set to `1`) |
-| `$0004` | Enable sample | Lock oscillators to base note | Lock sample to base note | Sample: override volume envelope | Enable relative volume 3+^| Oscillators' mix mode |
-| `$0005` | Enable filter 3+^| Filter mode 4+^| Filter cutoff MSBs |
-| `$0006` 8+^| Filter cutoff lower byte |
-| `$0007` 3+^| Filter slope 4+^| Filter resonance | Divide oscillators frequency by 4 |
-| `$0008` | Enable 1-bit noise 4+^| * 3+^| Pitch MSBs |
-| `$0009` 8+^| Pitch higher byte |
-| `$000A` 8+^| Pitch lower byte |
-| `$000B` 8+^| Sample index |
-| `$000C` |  |  |  |  |  |  |  |  |
-| `$000D` |  |  |  |  |  |  |  |  |
-| `$000E` |  |  |  |  |  |  |  |  |
-| `$000F` |  |  |  |  |  |  |  |  |
+| **Address** | **Bits:** `7` |  `6` | `5` | `4` | `3` | `2` | `1` | `0`
+| `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR
+| `$0001` 4+^| POKEY LFSR mode 4+^| Pulse width MSBs
+| `$0002` 8+^| Pulse width lower byte
+| `$0003` | Lock noise pitch 7+^| Noise note (only if `Lock noise pitch` is set to `1`)
+| `$0004` | Enable sample | Lock oscillators to base note | Lock sample to base note | Sample: override volume envelope | Enable relative volume 3+^| Oscillators' mix mode
+| `$0005` | Enable filter 3+^| Filter mode 4+^| Filter cutoff MSBs
+| `$0006` 8+^| Filter cutoff lower byte
+| `$0007` 3+^| Filter slope 4+^| Filter resonance | Divide oscillators frequency by 4
+| `$0008` | Enable 1-bit noise 4+^| * 3+^| Pitch MSBs
+| `$0009` 8+^| Pitch higher byte
+| `$000A` 8+^| Pitch lower byte
+| `$000B` 8+^| Sample index
+| `$000C` |  |  |  |  |  |  |  | 
+| `$000D` |  |  |  |  |  |  |  | 
+| `$000E` |  |  |  |  |  |  |  | 
+| `$000F` |  |  |  |  |  |  |  | 
 
 |===
 
