@@ -2,9 +2,11 @@ This is a fictional chip regitsers map. CYD comes from the name of klystrack sou
 
 ## Chip
 
-CYD chip has 64 channels, al equal in functionality. Every chip has 1KB (1024) of 8-bit hardware registers. Chip connects to the main control device of your choice via 8-bit data bus and 16-bit address bus. Channels' registers banks come one after another. The last 4 registers (e.g. `$3FC-$3FF` for channel 0) contain output of that channel in `Sint32` variable form. Registers `$FFF7-$FFFB` contain overall output data from all channels in the same format.
+CYD chip has 64 channels, al equal in functionality. Every chip has 1KB (1024) of 8-bit hardware registers. Chip connects to the main control device of your choice via 8-bit data bus and 16-bit address bus. Input clock frequency can vary from 0.5 MHz to 100 MHz. You must hold signals on data and address buses for at least 1 cycle in order for chip to actually read the data.
 
-All registers are readable. Unused registers always return `0`. `*` means that bit(s) go unused.
+Channels' registers banks come one after another. The last 4 registers (e.g. `$3FC-$3FF` for channel 0) contain output of that channel in `Sint32` variable form. Registers `$FFF7-$FFFB` contain overall output data from all channels in the same format.
+
+All registers are readable. Unused registers/bits always return `0`. `*` means that bit(s) go unused.
 
 |===
 | **Address** | **Bits:** `7` | `6` | `5` | `4` | `3` | `2` | `1` | `0`
@@ -42,6 +44,7 @@ All registers are readable. Unused registers always return `0`. `*` means that b
 | `$0015` 8+^| AY envelope frequency lower byte
 | `$0016` 8+^| Ring mod source
 | `$0017` 8+^| Hard sync source
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0018` 6+^| FX bus number | Enable multiosc. mode | *
 | `$0019` 8+^| Multiosc mode note 1
 | `$001A` 8+^| Multiosc mode note 2
