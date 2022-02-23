@@ -26,7 +26,7 @@ Here only addresses of channel 0 are written. To obtain arbitrary channel's addr
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0007` 3+^| Filter slope 4+^| Filter resonance | Divide oscillators frequency by 4
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$0008` | Enable 1-bit noise | Enable exponential volume | Enable exponential attack | Enable exponential decay | Enable exponential release 3+^| Pitch MSBs
+| `$0008` | Enable 1-bit noise | Enable exponential volume | Enable exponential attack | Enable exponential decay 4+^| Pitch MSBs
 | `$0009` 8+^| Pitch higher byte
 | `$000A` 8+^| Pitch lower byte
 | `$000B` 8+^| Sample index
@@ -55,7 +55,7 @@ Here only addresses of channel 0 are written. To obtain arbitrary channel's addr
 | `$001D` 8+^| Multiosc mode note 1
 | `$001E` 8+^| Multiosc mode note 2
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$001F` | FM use sample | FM enable exp. vol. | FM enable exp. atk. | FM enable exp. dec. | FM enable exp. rel. 3+^| FM modulator pitch MSBs
+| `$001F` | FM use sample | FM enable exp. vol. | FM enable exp. atk. | FM enable exp. dec. 4+^| FM modulator pitch MSBs
 | `$0020` 8+^| FM modulator pitch higher byte
 | `$0021` 8+^| FM modulator pitch lower byte
 | `$0022` 8+^| FM modulator sample index
@@ -76,6 +76,7 @@ Here only addresses of channel 0 are written. To obtain arbitrary channel's addr
 | `$002D` 4+^| FM modulator decay LSBs 4+^| FM modulator sustain MSBs
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$002E` | FM modulator sustain lowest bit 6+^| FM modulator release | FM modulator enable gate
+| `$002F` | Enable exponential release | FM enable exp. rel. 6+^| *
 
 |===
 
