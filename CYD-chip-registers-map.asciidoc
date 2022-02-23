@@ -7,23 +7,44 @@ CYD chip has 64 channels, al equal in functionality. Every chip has 1KB (1024) o
 All registers are readable. Unused registers always return `0`. `*` means that bit(s) go unused.
 
 |===
-| **Address** | **Bits:** `7` |  `6` | `5` | `4` | `3` | `2` | `1` | `0`
+| **Address** | **Bits:** `7` | `6` | `5` | `4` | `3` | `2` | `1` | `0`
 | `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0001` 4+^| POKEY LFSR mode 4+^| Pulse width MSBs
 | `$0002` 8+^| Pulse width lower byte
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0003` | Lock noise pitch 7+^| Noise note (only if `Lock noise pitch` is set to `1`)
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0004` | Enable sample | Lock oscillators to base note | Lock sample to base note | Sample: override volume envelope | Enable relative volume 3+^| Oscillators' mix mode
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0005` | Enable filter 3+^| Filter mode 4+^| Filter cutoff MSBs
 | `$0006` 8+^| Filter cutoff lower byte
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0007` 3+^| Filter slope 4+^| Filter resonance | Divide oscillators frequency by 4
-| `$0008` | Enable 1-bit noise 4+^| * 3+^| Pitch MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0008` | Enable 1-bit noise | Enable exponential volume | Enable exponential attack | Enable exponential decay | Enable exponential release 3+^| Pitch MSBs
 | `$0009` 8+^| Pitch higher byte
 | `$000A` 8+^| Pitch lower byte
 | `$000B` 8+^| Sample index
-| `$000C` |  |  |  |  |  |  |  | 
-| `$000D` |  |  |  |  |  |  |  | 
-| `$000E` |  |  |  |  |  |  |  | 
-| `$000F` |  |  |  |  |  |  |  | 
+| `$000C` 8+^| Volume
+| `$000D` 8+^| Panning (`$0` is left, `$80` is center, `$FF` is right)
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$000E` 6+^| Attack 2+^| Decay MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$000F` 4+^| Decay LSBs 4+^| Sustain MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0010` | Sustain lowest bit 6+^| Release | Enable envelope key scaling
+| `$0011` 8+^| Envelope key scaling level
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0012` | Enable volume key scaling | Enable AY envelope | AY8930 envelope mode 2+^| Envelope shape | Enable ring mod | Enable hard sync | Send to fx bus
+| `$0013` 8+^| Volume key scaling level
+| `$0014` 8+^| AY envelope frequency higher byte
+| `$0015` 8+^| AY envelope frequency lower byte
+| `$0016` 8+^| Ring mod source
+| `$0017` 8+^| Hard sync source
+| `$0018` 6+^| FX bus number | Enable multiosc. mode | *
+| `$0019` 8+^| Multiosc mode note 1
+| `$001A` 8+^| Multiosc mode note 2
 
 |===
 
