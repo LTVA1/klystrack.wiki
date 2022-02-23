@@ -8,6 +8,8 @@ Channels' registers banks come one after another. The last 4 registers (e.g. `$3
 
 All registers are readable. Unused registers/bits always return `0`. `*` means that bit(s) go unused.
 
+Here only addresses of channel 0 are written. To obtain arbitrary channel's address, simply add `$3FF * channel_number` to the address from table below.
+
 |===
 | **Address** | **Bits:** `7` | `6` | `5` | `4` | `3` | `2` | `1` | `0`
 | `$0000` | Sync oscs on gate enable | Enable gate | Pulse | Triangle | Sawtooth | Noise | Short noise period | Enable POKEY LFSR
@@ -44,8 +46,8 @@ All registers are readable. Unused registers/bits always return `0`. `*` means t
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$0016` | Enable volume key scaling | Enable AY envelope | AY8930 envelope mode 2+^| Envelope shape | Enable ring mod | Enable hard sync | Send to fx bus
 | `$0017` 8+^| Volume key scaling level
-| `$0018` 8+^| AY envelope frequency higher byte
-| `$0019` 8+^| AY envelope frequency lower byte
+| `$0018` 8+^| AY envelope detune frequency higher byte
+| `$0019` 8+^| AY envelope detune frequency lower byte
 | `$001A` 8+^| Ring mod source
 | `$001B` 8+^| Hard sync source
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
