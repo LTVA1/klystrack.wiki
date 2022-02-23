@@ -64,7 +64,7 @@ Here only addresses of channel 0 are written. To obtain arbitrary channel's addr
 | `$0025` 8+^| FM modulator sample end offset higher byte
 | `$0026` 8+^| FM modulator sample end offset lower byte
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$0027` | FM enable additive mode | FM enable volume key scaling | FM enable envelope key scaling | FM freq. table (0 = OPL, 1 = OPN) | * 3+^| FM feedback
+| `$0027` | FM enable additive mode | FM enable volume key scaling | FM enable envelope key scaling | * |  FM freq. table (0 = OPL, 1 = OPN) 3+^| FM feedback
 | `$0028` 8+^| FM modulator volume
 | `$0029` 8+^| FM modulator volume key scaling level
 | `$002A` 8+^| FM modulator envelope key scaling level
