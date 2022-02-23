@@ -28,26 +28,52 @@ All registers are readable. Unused registers/bits always return `0`. `*` means t
 | `$0009` 8+^| Pitch higher byte
 | `$000A` 8+^| Pitch lower byte
 | `$000B` 8+^| Sample index
-| `$000C` 8+^| Volume
-| `$000D` 8+^| Panning (`$0` is left, `$80` is center, `$FF` is right)
+| `$000C` 8+^| Sample start offset higher byte
+| `$000D` 8+^| Sample start offset lower byte
+| `$000E` 8+^| Sample end offset higher byte
+| `$000F` 8+^| Sample end offset lower byte
+| `$0010` 8+^| Volume
+| `$0011` 8+^| Panning (`$0` is left, `$80` is center, `$FF` is right)
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$000E` 6+^| Attack 2+^| Decay MSBs
+| `$0012` 6+^| Attack 2+^| Decay MSBs
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$000F` 4+^| Decay LSBs 4+^| Sustain MSBs
+| `$0013` 4+^| Decay LSBs 4+^| Sustain MSBs
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$0010` | Sustain lowest bit 6+^| Release | Enable envelope key scaling
-| `$0011` 8+^| Envelope key scaling level
+| `$0014` | Sustain lowest bit 6+^| Release | Enable envelope key scaling
+| `$0015` 8+^| Envelope key scaling level
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$0012` | Enable volume key scaling | Enable AY envelope | AY8930 envelope mode 2+^| Envelope shape | Enable ring mod | Enable hard sync | Send to fx bus
-| `$0013` 8+^| Volume key scaling level
-| `$0014` 8+^| AY envelope frequency higher byte
-| `$0015` 8+^| AY envelope frequency lower byte
-| `$0016` 8+^| Ring mod source
-| `$0017` 8+^| Hard sync source
+| `$0016` | Enable volume key scaling | Enable AY envelope | AY8930 envelope mode 2+^| Envelope shape | Enable ring mod | Enable hard sync | Send to fx bus
+| `$0017` 8+^| Volume key scaling level
+| `$0018` 8+^| AY envelope frequency higher byte
+| `$0019` 8+^| AY envelope frequency lower byte
+| `$001A` 8+^| Ring mod source
+| `$001B` 8+^| Hard sync source
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
-| `$0018` 6+^| FX bus number | Enable multiosc. mode | *
-| `$0019` 8+^| Multiosc mode note 1
-| `$001A` 8+^| Multiosc mode note 2
+| `$001C` 6+^| FX bus number | Enable multiosc. mode | Enable 2-op FM
+| `$001D` 8+^| Multiosc mode note 1
+| `$001E` 8+^| Multiosc mode note 2
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$001F` | FM use sample | FM enable exp. vol. | FM enable exp. atk. | FM enable exp. dec. | FM enable exp. rel. 3+^| FM modulator pitch MSBs
+| `$0020` 8+^| FM modulator pitch higher byte
+| `$0021` 8+^| FM modulator pitch lower byte
+| `$0022` 8+^| FM modulator sample index
+| `$0023` 8+^| FM modulator sample start offset higher byte
+| `$0024` 8+^| FM modulator sample start offset lower byte
+| `$0025` 8+^| FM modulator sample end offset higher byte
+| `$0026` 8+^| FM modulator sample end offset lower byte
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0027` | FM enable additive mode | FM enable volume key scaling | FM enable envelope key scaling | FM freq. table (0 = OPL, 1 = OPN) | * 3+^| FM feedback
+| `$0028` 8+^| FM modulator volume
+| `$0029` 8+^| FM modulator volume key scaling level
+| `$002A` 8+^| FM modulator envelope key scaling level
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$002B` 4+^| FM modulator frequency multiplier 4+^| FM modulator frequency divider
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$002C` 6+^| FM modulator attack 2+^| FM modulator decay MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$002D` 4+^| FM modulator decay LSBs 4+^| FM modulator sustain MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$002E` | FM modulator sustain lowest bit 6+^| FM modulator release | FM modulator enable gate
 
 |===
 
