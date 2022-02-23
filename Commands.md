@@ -13,7 +13,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | **Command** | **Description** |
 |:------------|:----------------|
 | `00xx` | set arpeggio note (final played note = played note + arpeggio note + vibrato etc.) |
-| `30xx` 🔴 | set noise note (in fixed pitch mode). The note is absolute and is not affected by vibrato/instrument base note/slide/arpeggio/etc. Useful for AY-like instruments where noise pitch is independent from tone generator. |
+| `30xx` 🔴 | set noise note (in fixed pitch mode). The note is absolute and is not affected by vibrato/instrument base note/slide/arpeggio/etc but is affected by 1/4th frequency divider. Useful for AY-like instruments where noise pitch is independent from tone generator. |
 | `40xx` | set absolute arpeggio note (final played note = absolute arpeggio note + vibrato etc.) |
 | `01xx`  | portamento up |
 | `02xx` | portamento down |
