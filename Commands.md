@@ -53,20 +53,20 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `11xx` | portamento up by one semitone |
 | `12xx` | portamento down by one semitone |
 | `17xx` | slide panning to left by xx |
-| `18xx` | set stereo panning to xx, 0 = left, 64 = center, 128 = right |
+| `18xx` | set stereo panning to xx, 0 = left, 64 = center, 128 = right (0 = left, 128 = center, 255 = right in klystrack-plus) |
 | `19xx` | slide panning to right by xx |
-| `1axx` | fade global volume, works similar to 0axx |
-| `1cxx` | set channel volume, works similar to 0cxx |
-| `1dxx` | set global volume, works similar to 0cxx |
-| `1fxx` | set play rate to xx (0x00XX in klystrack-plus) |
-| `43xx` 🔴 | set play rate higher byte to xx (0xXX00). Note that rate is capped at 44100 so if your desired value (desired higher byte + current lower byte) is bigger it won't be set. |
+| `1axx` | fade global volume, works similar to `0axx` |
+| `1cxx` | set channel volume, works similar to `0cxx` |
+| `1dxx` | set global volume, works similar to `0cxx` |
+| `1fxx` | set play rate to xx (`0x00XX` in klystrack-plus) |
+| `43xx` 🔴 | set play rate higher byte to xx (`0xXX00`). Note that rate is capped at 44100 so if your desired value (desired higher byte + current lower byte) is bigger it won't be set. |
 | `21xx` | filter cutoff up |
 | `22xx` | filter cutoff down |
 | `29xx` | set cutoff |
 | `2axx` | set resonance |
 | `2bxx` | set filter type |
 | `0e3x` 🔴 | set filter slope |
-| `2cxx` | combined set filter cutoff and type (0x00..0x7F = lowpass, 0x80..0xFF = highpass, similar to AHX command 4xx) |
+| `2cxx` | combined set filter cutoff and type (`0x00..0x7F` = lowpass, `0x80..0xFF` = highpass, similar to AHX command `4xx`) |
 | `2dxx` | jump to the end of the current pattern |
 | `33xx` | set FM modulator volume (level of modulation) |
 | `340x` | set FM feedback |
