@@ -76,7 +76,59 @@ Here only addresses of channel 0 are written. To obtain arbitrary channel's addr
 | `$002D` 4+^| FM modulator decay LSBs 4+^| FM modulator sustain MSBs
 |  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
 | `$002E` | FM modulator sustain lowest bit 6+^| FM modulator release | FM modulator enable gate
-| `$002F` | Enable exponential release | FM enable exp. rel. 6+^| *
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$002F` | Enable exponential release | FM enable exp. rel. | FM enable 4-op 4+^| 4-op algorithm | Enable expanded mode (each operator has arbitrary frequency)
+
+|===
+
+Down is the table of 4-op registers which are to come in future CYD chip revisions.
+
+|===
+
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0030` | Operator 1 enable noise | Operator 1 enable pulse | Operator 1 enable triangle | Operator 1 enable sawtooth | Operator 1 enable hard sync | Operator 1 enable gate | Operator 1 enable key sync | Operator 1 shorten noise cycle
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0031` | Operator 1 enable ring modulation | Operator 1 enable filter | Operator 1 enable sample | Operator 1 sample override volume envelope | Operator 1 enable volume key scaling | Operator 1 enable envelope key scaling | Operator 1 enable exponential volume | Operator 1 enable exponential attack
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0032` | Operator 1 enable exponential decay | Operator 1 enable exponential release | Operator 1 enable fixed noise pitch | Operator 1 enable 1-bit noise 3+^| Operator 1 feedback | Operator 1 enable SSG-EG
+| `$0033` 8+^| Operator 1 sample start offset higher byte
+| `$0034` 8+^| Operator 1 sample start offset lower byte
+| `$0035` 8+^| Operator 1 sample end offset higher byte
+| `$0036` 8+^| Operator 1 sample end offset lower byte
+| `$0037` 8+^| Operator 1 PW higher byte
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0038` 4+^| Operator 1 PW LSBs 4+^| Operator 1 pitch MSBs
+| `$0039` 8+^| Operator 1 pitch higher byte
+| `$003A` 8+^| Operator 1 pitch lower byte
+| `$003B` 8+^| Operator 1 volume
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$003C` 4+^| Operator 1 frequency multiplier 4+^| Operator 1 frequency divider
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$003D` | Operator 1 enable filter 7+^| Operator 1 constant noise note (only in fixed pitch noise mode)
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$003E` 4+^| Operator 1 filter resonance 3+^| Operator 1 filter type | *
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$003F` 3+^| Operator 1 filter slope | * 4+^| Operator 1 filter cutoff MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0040` 8+^| Operator 1 filter cutoff lower byte
+| `$0041` 8+^| Operator 1 volume key scaling level
+| `$0042` 8+^| Operator 1 envelope key scaling level
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0043` 6+^| Operator 1 attack 2+^| Operator 1 decay MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0044` 4+^| Operator 1 decay LSBs 4+^| Operator 1 sustain MSBs
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0045` | Operator 1 sustain lowest bit 6+^| Operator 1 release | *
+|  | *7* | *6* | *5* | *4* | *3* | *2* | *1* | *0*
+| `$0046` 3+^| Operator 1 SSG-EG mode | * 4+^| Operator 1 SSG-EG frequency MSBs
+| `$0047` 8+^| Operator 1 SSG-EG frequency higher byte
+| `$0048` 8+^| Operator 1 SSG-EG frequency lower byte
+| `$004A` 8+^| Operator 1 sample index
+| `$004B` 8+^| *
+| `$004C` 8+^| *
+| `$004D` 8+^| *
+| `$004E` 8+^| *
+| `$004F` 8+^| *
 
 |===
 
