@@ -58,6 +58,8 @@ The noise waveform can be controlled with the METAL flag which makes the noise v
 
 Using the 1/4th switch, it is possible to make the pitch two octaves lower (original frequency divided by four). This is so that there is more low range, in effect this makes the lowest pitch `C--2` (`C-0` minus two octaves.) Can be useful for hard sync and ring mod things.
 
+LOCK NOI PITCH makes noise to stay at constant "note" defined at the right side of this checkbox. This frequency is affected only by 1/4th switch and not affected by current main nite, portamento/slide, vibrato etc. Refer to [Commands](Commands)
+
 ## Wavetable ##
 
 WAVE is used to associate a [wavetable](Wavetable) sample with the instrument. Multiple instruments can share the same sample. OENV overrides the ADSR envelope for the sample, which can be useful when combining samples with the synth. The L flag locks the sample at its base note (set in the wavetable editor), also useful when combining with the synth and using the sample as a attack sound that always plays at the same pitch.
