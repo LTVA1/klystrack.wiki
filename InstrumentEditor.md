@@ -58,7 +58,9 @@ The noise waveform can be controlled with the METAL flag which makes the noise v
 
 Using the 1/4th switch, it is possible to make the pitch two octaves lower (original frequency divided by four). This is so that there is more low range, in effect this makes the lowest pitch `C--2` (`C-0` minus two octaves.) Can be useful for hard sync and ring mod things.
 
-LOCK NOI PITCH makes noise to stay at constant "note" defined at the right side of this checkbox. This frequency is affected only by 1/4th switch and not affected by current main nite, portamento/slide, vibrato etc. Refer to [Commands](Commands)
+LOCK NOI PITCH makes noise to stay at constant "note" defined at the right side of this checkbox. This frequency is affected only by 1/4th switch and not affected by current main note, portamento/slide, vibrato etc. Refer to [Commands](Commands) to see how you can control this separate noise pitch.
+
+ENABLE 1-BIT NOISE makes noise to swing between only 2 volume levels (NES/Gameboy) instead of going through intermediate values (SID/AY). See on oscilloscope how signals differ.
 
 ## Wavetable ##
 
@@ -69,6 +71,8 @@ WAVE is used to associate a [wavetable](Wavetable) sample with the instrument. M
 The volume envelope is a standard attack-decay-sustain-release type envelope. When the note is triggered, the attack (ATK) parameter controls the speed at which the volume rises to the level specified by the volume (VOL) parameter. The volume then decays (DEC) to the sustain (SUS) level (which is relative to the overall volume). When a note-off is triggered, the played sound then releases (fades out) at the rate controlled by the REL parameter.
 
 If RELATIVE is checked, all volume commands will be relative to the volume. That is, the command `0C20` will set the audible volume to 25% (32/128) of VOL. If RELATIVE is not checked, `0C20` will set the audible volume to 32 no matter what the instrument volume is.
+
+E.V. lets you set exponential volume scale instead of default linear one. Exponential volume is used by AY and a lot of FM chips. Linear is used by NES and Gameboy. ATK, DEC and REL let you change shape of corresponding envelope sections. Attack is curved upwards as on OPL3/OPL4 chips.
 
 ## Buzzer ##
 
@@ -85,6 +89,12 @@ The DETUNE parameter controls the semitone the buzzer modulates the player wavef
 ### Shape ###
 
 The shape parameter sets the shape of the envelope. 0-1 are saw waves and 2-3 are triangle waves.
+
+## AY8930 ##
+
+Enables AY8930-type buzzer. It works the same as default one, but has 32 volume steps of 16.
+
+**Note:** According to datasheet, original AY chips have linear volume and AY8930 has exponential volume. Nevertheless, here and in some emulators AY also has exponential volume.
 
 ## Sync/ring modulation ##
 
