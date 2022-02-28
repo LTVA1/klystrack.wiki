@@ -144,6 +144,10 @@ This flag disables restarting of the instrument program when a note is triggered
 
 Allows you to have more naturally sounding instruments. Volume key scaling means that if note is higher (than instrument base note), the volume will be lower, so perceived volume should stay the same (if you have good headphones of course which do not amplify or suppress some frequencies). If note is lower, volume is higher. Envelope key scaling shortens attack, decay and release if note is higher than base note and makes them longer if note is lower than base note. Think of it as a piano simulator: you've probably noticed that if you press rightmost piano key, you have very short burst of high-pitch sound, but if you press leftmost and hold it, you have very long sound. You can control degree of these key scalings by corresponding "Level" parameters.
 
+### Oscilloscope ###
+
+Useful for creating instruments you saw in "that cool oscilloscope view". Tries to hold the wave still. Has zero-cross trigger (horizontal midline level), so if your wave has several zero crosses per cycle or it is not crossing the midline at all it would be displayed "as is" and will jump/slide towards left or right.
+
 # Instrument program #
 
 When an instrument is triggered, the program starts executing from the beginning (unless NO PROG RESTART is set). The program executes an instruction according to the P.PRD (program period) parameter. If P.PRD is set to 1, the program will update every tick. If P.PRD is set to 2, the program will update every second check and so on.
