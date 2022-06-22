@@ -90,7 +90,7 @@ The DETUNE parameter controls the semitone the buzzer modulates the player wavef
 
 The shape parameter sets the shape of the envelope. 0-1 are saw waves and 2-3 are triangle waves.
 
-## AY8930 ##
+### AY8930 ###
 
 Enables AY8930-type buzzer. It works the same as default one, but has 32 volume steps of 16.
 
@@ -200,3 +200,6 @@ Use `Space` to combine the currently selected command with the command that is d
 ```
 
 Note how the second column doesn't follow the leftmost column as it did in the previous examples. This is because some of the commands are no longer executed separately. Also note that the jump is to the number in the _leftmost_ column.
+
+# 4-op FM editor #
+![https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png](https://github.com/LTVA1/klystrack/blob/master/4op_editor.png)
