@@ -203,3 +203,36 @@ Note how the second column doesn't follow the leftmost column as it did in the p
 
 # 4-op FM editor #
 ![https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png](https://github.com/LTVA1/klystrack/blob/master/4op_editor.png)
+
+You can open it by clicking "OPEN MENU" button next to 4-OP checkbox.
+
+This is fully-functional 4-op FM synth akin to what you can find inside Sega MD/Genesis, PC-98, OPL3 (which has a special switches to combine 2 2-op channels to form 1 4-op channel). It also has additional capabilities described below.
+
+4-op module is a self-sustained synth which means that it has no connection (except program and base note, see below) with main instrument. It means that you effectively have 4-op + 2-op FM synth on every channel.
+
+### Enable 3ch exp mode ###
+Allows you to set an arbitrary frequency for each operator as in main instrument (base note + finetune). If disabled, instrument base note will be applied to all operators.
+
+### Algorithm ###
+Lets you set one of 13 algorithms. In upper left corner of algorithm scheme window you will see hints about if some common 4-op FM capable chip has this algorithm.
+
+### Volume ###
+Sets master volume for 4-op synth output. The master volume does not affect the shape of output, it just makes it louder or quieter.
+
+### Use instrument program ###
+Allows you to rule all operators from main instrument program, so a lot of effects will change operators' corresponding parameters. If disabled, each operator can be controlled from its respective program.
+
+### Algorithm scheme window ###
+Lets you see how your operators are connected. By clicking on an opaerator's rectangle you select it and the whole editor starts showing its parameters. By default 1st operator is selected. If you set some feedback, a special contour will emerge on the scheme on top of selected operator.
+
+## Parameters ##
+Most parameters are like in main instrument editor. Filter is individual for every operator and is applied before main instrument filter.
+
+### MUL, DT, DT2 ###
+Let you change the frequency of the operator. DT shifts the pitch up or down by fractions of semitone. DT2 shifts the pitch up by around 2 semitones for each increment. If you enable 3ch exp mode, you will see base note and finetune settings there.
+
+### SSG-EG ###
+[currently not implemented]
+
+### Trigger delay ###
+[currently not implemented]
