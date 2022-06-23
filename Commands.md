@@ -72,6 +72,12 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `340x` | set FM feedback |
 | `35xy` | set FM multiplier (x multiplies frequency, y divides) |
 | `36xx` | set FM wave |
+| `3exx` 🔴 | set 4-op FM algorithm |
+| `13xx` 🔴 | set 4-op FM master volume |
+| `a0xx` 🔴 | trigger 4-op operator 1 release on tick xx |
+| `b0xx` 🔴 | trigger 4-op operator 2 release on tick xx |
+| `c0xx` 🔴 | trigger 4-op operator 3 release on tick xx |
+| `d0xx` 🔴 | trigger 4-op operator 4 release on tick xx |
 | `31xx` | slide buzz tuning up |
 | `32xx` | slide buzz tuning down |
 | `3f0x` | set buzz shape (0-3) |
