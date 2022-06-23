@@ -70,7 +70,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `2dxx` | jump to the end of the current pattern |
 | `33xx` | set FM modulator volume (level of modulation) |
 | `340x` | set FM feedback |
-| `35xy` | set FM multiplier (x multiplies frequency, y divides) |
+| `35xy` | set FM multiplier (x divides frequency, y multiplies) |
 | `36xx` | set FM wave |
 | `3exx` 🔴 | set 4-op FM algorithm |
 | `13xx` 🔴 | set 4-op FM master volume |
@@ -82,9 +82,26 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `b1xx` 🔴 | set 4-op FM operator 2 release rate to xx (0-63) |
 | `c1xx` 🔴 | set 4-op FM operator 3 release rate to xx (0-63) |
 | `d1xx` 🔴 | set 4-op FM operator 4 release rate to xx (0-63) |
-| `a2xy` 🔴 | set 4-op FM operator 1 frequency multiplier (x multiplies frequency, y divides) |
-| `a2xy` 🔴 | set 4-op FM operator 1 frequency multiplier (x multiplies frequency, y divides) |
-| `a2xy` 🔴 | set 4-op FM operator 1 frequency multiplier (x multiplies frequency, y divides) |
+| `a2xy` 🔴 | set 4-op FM operator 1 frequency multiplier (x divides frequency, y multiplies) |
+| `b2xy` 🔴 | set 4-op FM operator 2 frequency multiplier (x divides frequency, y multiplies) |
+| `c2xy` 🔴 | set 4-op FM operator 3 frequency multiplier (x divides frequency, y multiplies) |
+| `d2xy` 🔴 | set 4-op FM operator 4 frequency multiplier (x divides frequency, y multiplies) |
+| `a3xx` 🔴 | set 4-op FM operator 1 volume |
+| `b3xx` 🔴 | set 4-op FM operator 2 volume |
+| `c3xx` 🔴 | set 4-op FM operator 3 volume |
+| `d3xx` 🔴 | set 4-op FM operator 4 volume |
+| `a40x` 🔴 | set 4-op FM operator 1 detune (0 - DT1 -3, 3 - DT1 0, 6 - DT1 +3) |
+| `b40x` 🔴 | set 4-op FM operator 2 detune |
+| `c40x` 🔴 | set 4-op FM operator 3 detune |
+| `d40x` 🔴 | set 4-op FM operator 4 detune |
+| `a41x` 🔴 | set 4-op FM operator 1 coarse detune (OPM DT2, 0-3) |
+| `b41x` 🔴 | set 4-op FM operator 2 coarse detune |
+| `c41x` 🔴 | set 4-op FM operator 3 coarse detune |
+| `d41x` 🔴 | set 4-op FM operator 4 coarse detune |
+| `a42x` 🔴 | set 4-op FM operator 1 feedback (0-7) |
+| `b42x` 🔴 | set 4-op FM operator 2 feedback |
+| `c42x` 🔴 | set 4-op FM operator 3 feedback |
+| `d42x` 🔴 | set 4-op FM operator 4 feedback |
 | `31xx` | slide buzz tuning up |
 | `32xx` | slide buzz tuning down |
 | `3f0x` | set buzz shape (0-3) |
