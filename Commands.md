@@ -104,7 +104,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0e4x` 🔴 | Set exponential settings (1 is volume, 2 is attack, 4 is decay, 8 is release, if want to set volume and attack do 8 + 1 = 9, if want to disable only decay and keep others on do 11 etc., these are bits of hex number) |
 | `34cx` 🔴 | Set FM modulator exponential settings (as above) |
 | `fd00` ⬤ | loop begin |
-| `fexx` ⬤ | loop to previous "fd00" xx times |
+| `fexx` ⬤ | loop to previous "fd00" xx times. In `fe00` case it becomes an infinite loop |
 | `ffxx` ⬤ | go to step xx (leftmost number column in instrument macro) |
 | `fffe` ⬤ | nop (no operation). In instrument macro is displayed as `....` |
 | `ffff` ⬤ | end program |
