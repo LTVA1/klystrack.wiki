@@ -82,10 +82,22 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `b0xx` 🔴 | trigger 4-op FM operator 2 release on tick xx |
 | `c0xx` 🔴 | trigger 4-op FM operator 3 release on tick xx |
 | `d0xx` 🔴 | trigger 4-op FM operator 4 release on tick xx |
-| `a1xx` 🔴 | set 4-op FM operator 1 release rate to xx (0-63) |
-| `b1xx` 🔴 | set 4-op FM operator 2 release rate to xx (0-63) |
-| `c1xx` 🔴 | set 4-op FM operator 3 release rate to xx (0-63) |
-| `d1xx` 🔴 | set 4-op FM operator 4 release rate to xx (0-63) |
+| `a5xx` 🔴 | set 4-op FM operator 1 attack rate. 0-3F sets attack rate of current channel's operator. 40-7F sets (xx - 0x40) attack rate for all channels' operator which have the same instrument as on current channel |
+| `b5xx` 🔴 | set 4-op FM operator 2 attack rate. 0-3F sets attack rate of current channel's operator. 40-7F sets (xx - 0x40) attack rate for all channels' operator which have the same instrument as on current channel |
+| `c5xx` 🔴 | set 4-op FM operator 3 attack rate. 0-3F sets attack rate of current channel's operator. 40-7F sets (xx - 0x40) attack rate for all channels' operator which have the same instrument as on current channel |
+| `d5xx` 🔴 | set 4-op FM operator 4 attack rate. 0-3F sets attack rate of current channel's operator. 40-7F sets (xx - 0x40) attack rate for all channels' operator which have the same instrument as on current channel |
+| `a6xx` 🔴 | set 4-op FM operator 1 decay rate. 0-3F sets decay rate of current channel's operator. 40-7F sets (xx - 0x40) decay rate for all channels' operators which have the same instrument as on current channel |
+| `b6xx` 🔴 | set 4-op FM operator 2 decay rate. 0-3F sets decay rate of current channel's operator. 40-7F sets (xx - 0x40) decay rate for all channels' operators which have the same instrument as on current channel |
+| `c6xx` 🔴 | set 4-op FM operator 3 decay rate. 0-3F sets decay rate of current channel's operator. 40-7F sets (xx - 0x40) decay rate for all channels' operators which have the same instrument as on current channel |
+| `d6xx` 🔴 | set 4-op FM operator 4 decay rate. 0-3F sets decay rate of current channel's operator. 40-7F sets (xx - 0x40) decay rate for all channels' operators which have the same instrument as on current channel |
+| `a7xx` 🔴 | set 4-op FM operator 1 sustain level. 0-1F sets sustain level of current channel's operator. 20-3F sets (xx - 0x20) sustain level for all channels' operators which have the same instrument as on current channel |
+| `b7xx` 🔴 | set 4-op FM operator 2 sustain level. 0-1F sets sustain level of current channel's operator. 20-3F sets (xx - 0x20) sustain level for all channels' operators which have the same instrument as on current channel |
+| `c7xx` 🔴 | set 4-op FM operator 3 sustain level. 0-1F sets sustain level of current channel's operator. 20-3F sets (xx - 0x20) sustain level for all channels' operators which have the same instrument as on current channel |
+| `d7xx` 🔴 | set 4-op FM operator 4 sustain level. 0-1F sets sustain level of current channel's operator. 20-3F sets (xx - 0x20) sustain level for all channels' operators which have the same instrument as on current channel |
+| `a1xx` 🔴 | set 4-op FM operator 1 release rate. 0-3F sets release rate of current channel' operator. 40-7F sets (xx - 0x40) release rate for all channels' operators which have the same instrument as on current channel |
+| `b1xx` 🔴 | set 4-op FM operator 2 release rate. 0-3F sets release rate of current channel' operator. 40-7F sets (xx - 0x40) release rate for all channels' operators which have the same instrument as on current channel |
+| `c1xx` 🔴 | set 4-op FM operator 3 release rate. 0-3F sets release rate of current channel' operator. 40-7F sets (xx - 0x40) release rate for all channels' operators which have the same instrument as on current channel |
+| `d1xx` 🔴 | set 4-op FM operator 4 release rate. 0-3F sets release rate of current channel' operator. 40-7F sets (xx - 0x40) release rate for all channels' operators which have the same instrument as on current channel |
 | `a2xy` 🔴 | set 4-op FM operator 1 frequency multiplier (x divides frequency, y multiplies) |
 | `b2xy` 🔴 | set 4-op FM operator 2 frequency multiplier (x divides frequency, y multiplies) |
 | `c2xy` 🔴 | set 4-op FM operator 3 frequency multiplier (x divides frequency, y multiplies) |
