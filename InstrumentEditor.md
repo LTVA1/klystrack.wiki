@@ -229,10 +229,10 @@ Lets you see how your operators are connected. By clicking on an operator's rect
 Most parameters are like in main instrument editor. Filter is individual for every operator and is applied before main instrument filter.
 
 ### MUL, DT, DT2 ###
-Let you change the frequency of the operator. DT shifts the pitch up or down by fractions of semitone. DT2 shifts the pitch up by around 2 semitones for each increment. If you enable 3ch exp mode, you will see base note and finetune settings there.
+Let you change the frequency of the operator. DT shifts the pitch up or down by fractions of semitone. DT2 shifts the pitch up by several semitones for each increment. If you enable 3ch exp mode, you will see base note and finetune settings there.
 
 ### SSG-EG ###
 [currently not implemented]
 
 ### Trigger delay ###
-[currently not implemented]
+Lets you delay a specific operator triggering. For example, if your song rate is 50 (default value), and you set this parameter to 3F (decimal: 63), than this particular operator will be triggered around 1.2 seconds later than general instrument trigger. Note that the operators' program execution will also start later by the same ~1.2 seconds.
