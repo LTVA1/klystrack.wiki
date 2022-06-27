@@ -15,3 +15,9 @@ Basically, the wavetable makes it possible for an instrument to play an actual s
 Use WAVE to select the wave to be edited. Loading a wave will set the sample rate but it can be fine tuned with RATE. BASE sets the base note (the pitch of the sampled sound). NO INTERPOLATION disables smooth playback (useful for lo-fi samples that get very muddy with interpolation). LOOP enables looping between BEGIN and END, PINGPONG makes the loop run back and forth.
 
 Use the keyboard to preview the currently selected wavetable item.
+
+## Presets ##
+
+You can generate a wave from preset. Default length is 256 steps which combined with linear interpolation gives you a perfect enough rendition.
+
+In klystrack you can generate only OPL3 0 to OPL3 6 waves. In klystrack-plus OPL3 7 wave is available, as well as some OPZ waves and all MA (SMAF) FM chips series waves (first 8 waves on these chips are just OPL3 waves).
