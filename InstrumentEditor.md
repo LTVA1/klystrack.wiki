@@ -223,7 +223,7 @@ Sets master volume for 4-op synth output. The master volume does not affect the 
 Allows you to rule all operators from main instrument program, so a lot of effects will change operators' corresponding parameters. If disabled, each operator can be controlled from its respective program.
 
 ### Algorithm scheme window ###
-Lets you see how your operators are connected. By clicking on an operator's rectangle you select it and the whole editor starts showing its parameters. By default 1st operator is selected. If you set some feedback, a special contour will emerge on the scheme on top of selected operator.
+Lets you see how your operators are connected. By clicking on an operator's rectangle you select it and the whole editor starts showing its parameters. By default 1st operator is selected. If you set some feedback, a special contour will emerge on the scheme on top of selected operator. The brighter the contour is, the higher feedback value is.
 
 ## Parameters ##
 Most parameters are like in main instrument editor. Filter is individual for every operator and is applied before main instrument filter.
