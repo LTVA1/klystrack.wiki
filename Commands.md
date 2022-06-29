@@ -78,6 +78,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `36xx` | set FM wave |
 | `3exx` 🔴 | set 4-op FM algorithm |
 | `13xx` 🔴 | set 4-op FM master volume |
+| `341x` 🔴 | set 4-op FM operator detune (works only from operator's program). 0 = -7 detune, F and E = +7 detune |
+| `342x` 🔴 | set 4-op FM operator coarse detune (works only from operator's program). OPM DT2, 0-3. |
 | `a0xx` 🔴 | trigger 4-op FM operator 1 release on tick xx |
 | `b0xx` 🔴 | trigger 4-op FM operator 2 release on tick xx |
 | `c0xx` 🔴 | trigger 4-op FM operator 3 release on tick xx |
@@ -106,7 +108,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `b3xx` 🔴 | set 4-op FM operator 2 volume |
 | `c3xx` 🔴 | set 4-op FM operator 3 volume |
 | `d3xx` 🔴 | set 4-op FM operator 4 volume |
-| `a40x` 🔴 | set 4-op FM operator 1 detune (0 - DT1 -3, 3 - DT1 0, 6 - DT1 +3) |
+| `a40x` 🔴 | set 4-op FM operator 1 detune (0 = -7 detune, F and E = +7 detune) |
 | `b40x` 🔴 | set 4-op FM operator 2 detune |
 | `c40x` 🔴 | set 4-op FM operator 3 detune |
 | `d40x` 🔴 | set 4-op FM operator 4 detune |
@@ -114,7 +116,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `b41x` 🔴 | set 4-op FM operator 2 coarse detune |
 | `c41x` 🔴 | set 4-op FM operator 3 coarse detune |
 | `d41x` 🔴 | set 4-op FM operator 4 coarse detune |
-| `a42x` 🔴 | set 4-op FM operator 1 feedback (0-7) |
+| `a42x` 🔴 | set 4-op FM operator 1 feedback (0-F) |
 | `b42x` 🔴 | set 4-op FM operator 2 feedback |
 | `c42x` 🔴 | set 4-op FM operator 3 feedback |
 | `d42x` 🔴 | set 4-op FM operator 4 feedback |
