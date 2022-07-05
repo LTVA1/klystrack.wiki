@@ -16,6 +16,8 @@ Use WAVE to select the wave to be edited. Loading a wave will set the sample rat
 
 Use the keyboard to preview the currently selected wavetable item.
 
+Press `Delete` to delete selected wavetable item.
+
 ## Presets ##
 
 You can generate a wave from preset. Default length is 256 steps which combined with linear interpolation gives you a perfect enough rendition.
