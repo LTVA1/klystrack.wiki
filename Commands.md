@@ -129,14 +129,22 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `exxx` 🔴 | Set wave end point. If wave is looped, this command sets ending point up to which sample will loop at every its cycle, in pingpong mode it will change playback direction at this point instead of "end" point set in wavetable window. e000 means that sample ends where it should (e.g. if sample is 256 steps long and "end" is set at 255), e400 means that sample playback stops at 75% point, e800 means only first half is played etc. |
 | `44xx` 🔴 | Wave start point up |
 | `45xx` 🔴 | Wave start point down |
+| `0e6x` 🔴 | Wave start point up (fine). All these "fine" commands give you 65535 discrete steps for the offset or end point. |
+| `0e7x` 🔴 | Wave start point down (fine) |
 | `46xx` 🔴 | Wave end point up (further from end) |
 | `47xx` 🔴 | Wave end point down (closer to end) |
+| `0e8x` 🔴 | Wave end point up (fine) |
+| `0efx` 🔴 | Wave end point down (fine) |
 | `4bxx` 🔴 | Same as `5xxx` but for FM modulator. |
 | `70xx` 🔴 | Same as `exxx` but for FM modulator. |
 | `4exx` 🔴 | FM wave start point up |
 | `4fxx` 🔴 | FM wave start point down |
-| `71xx` 🔴 | FM wave end point up (further from end) |
-| `72xx` 🔴 | FM wave end point down (closer to end) |
+| `343x` 🔴 | FM wave start point up (fine) |
+| `344x` 🔴 | FM wave start point down (fine) |
+| `71xx` 🔴 | FM wave end point up |
+| `72xx` 🔴 | FM wave end point down |
+| `345x` 🔴 | FM wave end point up (fine) |
+| `346x` 🔴 | FM wave end point down (fine) |
 | `6xxx` | set fine cutoff frequency (0-fff) |
 | `7dxx` | restart instrument program |
 | `8xxx` 🔴 | set fine pulse width (0-fff) |
