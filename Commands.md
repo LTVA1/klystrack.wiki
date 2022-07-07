@@ -80,6 +80,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `13xx` 🔴 | set 4-op FM master volume |
 | `341x` 🔴 | set 4-op FM operator detune (works only from operator's program). 0 = -7 detune, F and E = +7 detune |
 | `342x` 🔴 | set 4-op FM operator coarse detune (works only from operator's program). OPM DT2, 0-3. |
+| `347x` 🔴 | set 4-op FM operator SSG-EG mode (works only from operator's program). 0-7. |
 | `a0xx` 🔴 | trigger 4-op FM operator 1 release on tick xx |
 | `b0xx` 🔴 | trigger 4-op FM operator 2 release on tick xx |
 | `c0xx` 🔴 | trigger 4-op FM operator 3 release on tick xx |
@@ -120,6 +121,10 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `b42x` 🔴 | set 4-op FM operator 2 feedback |
 | `c42x` 🔴 | set 4-op FM operator 3 feedback |
 | `d42x` 🔴 | set 4-op FM operator 4 feedback |
+| `a43x` 🔴 | set 4-op FM operator 1 SSG-EG mode (0-7) |
+| `b43x` 🔴 | set 4-op FM operator 2 SSG-EG mode (0-7) |
+| `c43x` 🔴 | set 4-op FM operator 3 SSG-EG mode (0-7) |
+| `d43x` 🔴 | set 4-op FM operator 4 SSG-EG mode (0-7) |
 | `31xx` | slide buzz tuning up |
 | `32xx` | slide buzz tuning down |
 | `3f0x` | set buzz shape (0-3) |
