@@ -229,7 +229,7 @@ Lets you see how your operators are connected. By clicking on an operator's rect
 Most parameters are like in main instrument editor. Filter is individual for every operator and is applied before main instrument filter.
 
 ### MUL, DT, DT2 ###
-Let you change the frequency of the operator. DT shifts the pitch up or down by around 1 cent with each increment/decrement. DT2 shifts the pitch up by around several semitones for each increment (good for creating inharmonic sounds). If you enable 3ch exp mode, you will see base note and finetune settings there.
+Let you change the frequency of the operator. The left MUL number lets you divide the frequency, the right one multiplies it. DT shifts the pitch up or down by around 1 cent with each increment/decrement. DT2 shifts the pitch up by around several semitones for each increment (good for creating inharmonic sounds). If you enable 3ch exp mode, you will see base note and finetune settings there.
 
 ### SSG-EG ###
 [currently not implemented]
