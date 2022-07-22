@@ -165,7 +165,7 @@ The following example is a simple 0-4-7 major arpeggio:
 03 03 FF00   jump back to step 00
 ```
 
-Note that you can also specify the arpeggio notes by using the track command `10xy`. This makes it possible to use the same instrument to play different arpeggio chords. In the program, you can refer to those two notes with {{00f0}} and {{00f1}}. For the above example, the following program and track data achieves the same:
+Note that you can also specify the arpeggio notes by using the track command `10xy`. This makes it possible to use the same instrument to play different arpeggio chords. In the program, you can refer to those two notes with `00f0` and `00f1`. For the above example, the following program and track data achieves the same:
 
 ```
 00 00 0000   set arpeggio note to 0 (the same note as played)
@@ -229,7 +229,7 @@ Lets you see how your operators are connected. By clicking on an operator's rect
 Most parameters are like in main instrument editor. Filter is individual for every operator and is applied before main instrument filter.
 
 ### MUL, DT, DT2 ###
-Let you change the frequency of the operator. DT shifts the pitch up or down by fractions of semitone. DT2 shifts the pitch up by several semitones for each increment. If you enable 3ch exp mode, you will see base note and finetune settings there.
+Let you change the frequency of the operator. DT shifts the pitch up or down by around 1 cent with each increment/decrement. DT2 shifts the pitch up by around several semitones for each increment (good for creating inharmonic sounds). If you enable 3ch exp mode, you will see base note and finetune settings there.
 
 ### SSG-EG ###
 [currently not implemented]
