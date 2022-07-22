@@ -152,7 +152,7 @@ Useful for creating instruments you saw in "that cool oscilloscope view". Tries 
 
 When an instrument is triggered, the program starts executing from the beginning (unless NO PROG RESTART is set). The program executes an instruction according to the P.PRD (program period) parameter. If P.PRD is set to 1, the program will update every tick. If P.PRD is set to 2, the program will update every second check and so on.
 
-A program modifies the played waveform and can be used to create more interesting sounds. The commands are the same as the [track commands](Commands.md). This means the program can also be thought as a macro: you do not need to enter the same track commands if the instrument executes has the same commands in the program.
+A program modifies the played waveform and can be used to create more interesting sounds. The commands are the same as the [track commands](https://github.com/LTVA1/klystrack/wiki/Commands). This means the program can also be thought as a macro: you do not need to enter the same track commands if the instrument executes has the same commands in the program.
 
 The program can be edited by moving to the program and pressing return on the instruction you want to edit.
 
