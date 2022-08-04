@@ -154,6 +154,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `7dxx` | restart instrument program |
 | `8xxx` 🔴 | set fine pulse width (0-fff) |
 | `7c00` | trigger release |
+| `7300` 🔴 | trigger instrument program release (if `fb00` is present in instrument program) |
 | `4d00` 🔴 | trigger FM carrier release |
 | `4c00` 🔴 | trigger FM modulator release |
 | `0e4x` 🔴 | Set exponential settings (1 is volume, 2 is attack, 4 is decay, 8 is release, if want to set volume and attack do 8 + 1 = 9, if want to disable only decay and keep others on do 11 etc., these are bits of hex number) |
