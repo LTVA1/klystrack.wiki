@@ -48,6 +48,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0ecx` | set volume to zero on tick x (note cut) |
 | `0edx` | start playing current note on tick x (note delay) |
 | `0eex` 🔴 | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
+| `0e0x` 🔴 | set sine wave phase shift (in (pi / 8) * x increment). Works only with built-in sine wave (does not work sith sample / wavetable) |
 | `0fxy` | set play speeds to x and y. if x is 0, set both to y |
 | `41xx` 🔴 | set play speed 1 to xx |
 | `42xx` 🔴 | set play speed 2 to xx |
