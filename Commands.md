@@ -81,6 +81,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `36xx` | set FM wave |
 | `3exx` 🔴 | set 4-op FM algorithm |
 | `13xx` 🔴 | set 4-op FM master volume |
+| `348x` 🔴 | fade 4-op FM master volume up by x |
+| `349x` 🔴 | fade 4-op FM master volume down by x |
 | `341x` 🔴 | set 4-op FM operator detune (works only from operator's program). 0 = -7 detune, F and E = +7 detune |
 | `342x` 🔴 | set 4-op FM operator coarse detune (works only from operator's program). OPM DT2, 0-3. |
 | `347x` 🔴 | set 4-op FM operator SSG-EG mode (works only from operator's program). 0-F (0-7 disables SSG-EG, 8-F enables SSG-EG and sets mode: e.g. if you want to set mode 0 and enable SSG-EG you write 8, to set mode 3 and enable you write B etc.) |
