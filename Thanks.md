@@ -9,5 +9,5 @@
 | major Den  | Theme (Golden\_Brown) |
 | n00bstar/random | example songs (dr.happy.kt, smp\_dpintro.kt, castlevania.kt) |
 | llyode | example song (Ocean Loader III.kt) |
-| System64 | example song (Magica.kt), ideas, cosine interpolation algorithm |
+| System64 | example songs (Magica.kt, 4-Dimensional-Goddess-Of-Existence.kt), ideas, cosine interpolation algorithm |
 | Ravancloak | ideas, theme (Ravancore) | 
