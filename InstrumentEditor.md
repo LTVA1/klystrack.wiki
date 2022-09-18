@@ -46,7 +46,7 @@ If enabled, this instrument will output to the chain set by FX BUS (see below.)
 
 ## Waveform ##
 
-PUL, SAW, TRI and NOI select pulse (a.k.a. square wave), sawtooth, triangle and noise waveforms, respectively. If multiple forms are selected, they are bitwise ANDed to form a combination. You can change osc. mix mode to have different mixing.
+PUL, SAW, TRI, NOI and SINE select pulse (a.k.a. square wave), sawtooth, triangle, noise and sine waveforms, respectively. If multiple forms are selected, they are bitwise ANDed to form a combination. You can change osc. mix mode to have different mixing.
 
 The PW parameter controls the pulse width (duty cycle) of the pulse wave. 7FF is a symmetric square wave and 0 is no wave at all. 0x900 sounds like 0x700, 0xf00 like 0x100 etc. Generally, the higher the value, the deeper the sound is and small values produce a thin sound.
 
@@ -56,7 +56,9 @@ Sawtooth makes a sound that is in between of square wave and triangle wave.
 
 The noise waveform can be controlled with the METAL flag which makes the noise values loop, in effect producing audible ringing when the played frequency is high enough. Refer to the cowbell example instrument.
 
-Using the 1/4th switch, it is possible to make the pitch two octaves lower (original frequency divided by four). This is so that there is more low range, in effect this makes the lowest pitch `C--2` (`C-0` minus two octaves.) Can be useful for hard sync and ring mod things.
+Sine wave is... sine wave. PH. SHIFT is sine phase shift (relative to other waveforms). Each increment shifts sine phase for pi/8. Mostly useful in 4OP FM described below, but you can achieve interesting effects by combining sine wave with other waveforms.
+
+Using the 1/4th switch, it is possible to make the pitch two octaves lower (original frequency divided by four). This is so that there is more low range, in effect this makes the lowest pitch `C--7` (`C-0` minus seven octaves.) Can be useful for hard sync and ring mod things.
 
 LOCK NOI PITCH makes noise to stay at constant "note" defined at the right side of this checkbox. This frequency is affected only by 1/4th switch and not affected by current main note, portamento/slide, vibrato etc. Refer to [Commands](Commands) to see how you can control this separate noise pitch.
 
@@ -222,6 +224,9 @@ Sets master volume for 4-op synth output. The master volume does not affect the 
 ### Use instrument program ###
 Allows you to rule all operators from main instrument program, so a lot of effects will change operators' corresponding parameters. If disabled, each operator can be controlled from its respective program.
 
+### Bypass main instrument filter ###
+Allows you to route 4OP FM signal around main instrument filter, so it does not affect how 4OP FM sounds. Useful if you want to e.g. combine classic C64 bass with lowpass filter cutoff sweep and some 4OP Genesis-style bass: if this option is selected, filter sweep would not affect FM part of the sound.
+
 ### Algorithm scheme window ###
 Lets you see how your operators are connected. By clicking on an operator's rectangle you select it and the whole editor starts showing its parameters. By default 1st operator is selected. If you set some feedback, a special contour will emerge on the scheme on top of selected operator. The brighter the contour is, the higher feedback value is.
 
@@ -232,7 +237,7 @@ Most parameters are like in main instrument editor. Filter is individual for eve
 Let you change the frequency of the operator. The left MUL number lets you divide the frequency, the right one multiplies it. DT shifts the pitch up or down by around 1 cent with each increment/decrement. DT2 shifts the pitch up by around several semitones for each increment (good for creating inharmonic sounds). If you enable 3ch exp mode, you will see base note and finetune settings there.
 
 ### SSG-EG ###
-[currently not implemented]
+Resembles classic SSG-EG from YM2612. The difference is that sustain level does not affect how it works -- it always swings the envelope between max volume ("TL") level and 0 volume, and attack rate is not accounted too, so you have only 2 controls: decay rate and operator volume. All 8 SSG-EG modes are implemented.
 
 ### Trigger delay ###
 Lets you delay a specific operator triggering. For example, if your song rate is 50 (default value), and you set this parameter to 3F (decimal: 63), than this particular operator will be triggered around 1.2 seconds later than general instrument trigger. Note that the operators' program execution will also start later by the same ~1.2 seconds.
