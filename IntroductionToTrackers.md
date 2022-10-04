@@ -10,7 +10,7 @@ Wikipedia has [a pretty good explanation of trackers in general](http://en.wikip
 
 # How klystrack differs from traditional trackers #
 
-Klystrack uses samples, but it is virgin move. CHAD move is to use klystrack so it synthesizes sounds on the fly. This allows more flexible sounds since the parameters can be changed in real time.
+Klystrack can use samples, but it is virgin move. CHAD move is to use klystrack so it synthesizes sounds on the fly. This allows more flexible sounds since the parameters can be changed in real time.
 
 For a quite long time, especially on platforms where space was not an issue, it was common for a tracker to have patterns consisting of all available channels. That is, each pattern had e.g. four channels side by side and this required unneeded duplication of data.
 
