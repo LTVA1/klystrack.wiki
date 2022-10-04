@@ -1,8 +1,6 @@
-## Future plans
-
 - ~~additive mode for current 2-op fm synth~~ done in v0.4
-- 4-op fm synth with all 12 algorithms I've found. If algorithm is from OPL3 or Sega chip special tip emerges. Each op has its own macro, filter, envelope, etc. Filter of the main instrument filters overall output of the 4-op stack AFTER individual ops' filters. 
-- commands for setting start and end points of the sample from instrument macro (the result is you can use less samples, e.g. use sine and make lower half sine and upper half sine from the same sample for different instruments) 
+- ~~4-op fm synth with all 12 algorithms I've found. If algorithm is from OPL3 or Sega chip special tip emerges. Each op has its own macro, filter, envelope, etc. Filter of the main instrument filters overall output of the 4-op stack AFTER individual ops' filters.~~ sort of done in v0.10.0-alpha1
+- ~~commands for setting start and end points of the sample from instrument macro (the result is you can use less samples, e.g. use sine and make lower half sine and upper half sine from the same sample for different instruments)~~ done in v0.9
 - Song info or song comment (separate window with arbitrary amount of text as in e.g. Impulse tracker)
 - ~~Oscilloscope in instrument editing window which shows current waveform produced by instrument~~ done in v0.8
 - ~~Exponential wave in wavegen (mainly for OPL3)~~ done in v0.3
@@ -16,9 +14,15 @@
 - ~~More command columns (up to 8, absolutely not related to [Furnace](https://github.com/tildearrow/furnace))~~ done in v0.8
 - `.vgm` file export (oh god it will be crazy). Before export unnecessary complex algorithm checks where user fucked up (used FM instrument or sawtooth wave in case of exporting for 2A03, used anything except noise of 10th channel for Genesis etc.) and tells where exactly.
 - `.sid` export, possibly steal algorithm from goattracker or smth. 1-8 SIDs, user would specify each SID address (e.g. `$6A0F`). Sample support (4-bit and 8-bit).
-- FamiTracker files import (`.ftm`, `.0cc`, `.eft` and others, one song at a time)
+- FamiTracker files import (`.ftm`, `.0cc`, `.dnm`, `.eft` and others, one song at a time)
 - `.dmf` import (probably steal algorithm from… [you know](https://github.com/tildearrow/furnace))
 - `.a2m` (Adlib Tracker II) file import
+- `.rmt` (Raster Music Tracker) file import
+- `.s3m` (Schism Tracker) file import
+- `.it` (Impulse Tracker) file import
+- `.MED` (OctaMED tracker) file import
+- `.mid`/`.midi` file import along with some kind of klystrack own file for creating instrument banks
+- MIDI input support
 - `.mptm` import (OpenMPT file)
-- [`.fur`](https://github.com/tildearrow/furnace) import. I love how this tracker also uses 16-bit commands (and will probably steal some algorithms from it). Deflemask killer (potentially).
-- Custom envelope for instruments and thus more precise `.xm` (and maybe other formats) import
+- [`.fur`](https://github.com/tildearrow/furnace) import. I love how this tracker also uses 16-bit commands (and will probably steal some algorithms from it). Deflemask killer.
+- Custom envelope for instruments and thus more precise `.xm` (and maybe other formats) import. Maybe make Yamaha FM chips (YM2612 envelope, `TL-AR-D1R-TL1-D2R-RR` style) envelope as separate option.
