@@ -94,7 +94,7 @@ The shape parameter sets the shape of the envelope. 0-1 are saw waves and 2-3 ar
 
 ### AY8930 ###
 
-Enables AY8930-type buzzer. It works the same as default one, but has 32 volume steps of 16.
+Enables AY8930-type buzzer. It works the same as default one, but has 32 volume steps instead of 16.
 
 **Note:** According to datasheet, original AY chips have linear volume and AY8930 has exponential volume. Nevertheless, here and in some emulators AY also has exponential volume.
 
