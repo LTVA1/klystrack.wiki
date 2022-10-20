@@ -30,7 +30,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `09xx` | set pulse width |
 | `0axy` | Fade volume up by x, down by y |
 | `4axy` 🔴 | Fade FM modulator volume up by x, down by y |
-| `0bxx` | set waveform. xx is a hex number, 7 lower bits of which are controlling different waves: `SINE WAVE LFSR S T P N`, where `SINE` is sine wave, `WAVE` is wavetable entry (wavetable/sample), `LFSR` is POKEY LFSR (sometimes called "distortion") `S` is sawtooth wave, `T` is triangle wave, `P` is pulse wave, `N` is noise. So to enable only noise you use `0b01`, to disable all waves you use `0b00`, for sine only you use `0b40`, for sine + triangle + pulse you use `0b46` etc. |
+| `0bxx` | set waveform. xx is a hex number, 7 lower bits of which are controlling different waves: `SINE WAVE LFSR S T P N`, where `SINE` is sine wave, `WAVE` is wavetable entry (wavetable/sample), `LFSR` is POKEY LFSR (sometimes called "distortion"), `S` is sawtooth wave, `T` is triangle wave, `P` is pulse wave, `N` is noise. So to enable only noise you use `0b01`, to disable all waves you use `0b00`, for sine only you use `0b40`, for sine + triangle + pulse you use `0b46` etc. |
 | `0e5x` 🔴 | set noise mode (1 = 1-bit, 2 = metal, 4 = fixed pitch, 6 = 2 + 4 = metal + fixed pitch etc.) |
 | `0cxx` | set volume |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
@@ -49,7 +49,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0edx` | start playing current note on tick x (note delay) |
 | `0eex` 🔴 | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
 | `0e0x` 🔴 | set sine wave phase shift (in (pi / 8) * x increment). Works only with built-in sine wave (does not work with sample / wavetable) |
-| `0fxy` | set play speeds to x and y. if x is 0, set both to y. In instrument program works as `0fxx` where `xx` is program period (how many tick it takes the program to advance to the next step) |
+| `0fxy` | set play speeds to x and y. if x is 0, set both to y. In instrument program works as `0fxx` where `xx` is program period (how many ticks it takes the program to advance to the next step) |
 | `41xx` 🔴 | set play speed 1 to xx |
 | `42xx` 🔴 | set play speed 2 to xx |
 | `10xy` | set external arpeggio notes (used with 00f0 and 00f1 in the program) |
