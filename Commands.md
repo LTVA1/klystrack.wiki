@@ -30,7 +30,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `09xx` | set pulse width |
 | `0axy` | Fade volume up by x, down by y |
 | `4axy` 🔴 | Fade FM modulator volume up by x, down by y |
-| `0b0x` | set waveform (1 = noise, 2 = pulse, 4 = triangle, 8 = saw, 9 = 1 + 8 = noise + saw etc.) |
+| `0bxx` | set waveform. xx is a hex number, 7 lower bits of which are controlling different waves: `SINE WAVE LFSR S T P N`, where `SINE` is sine wave, `WAVE` is wavetable entry (wavetable/sample), `LFSR` is POKEY LFSR (sometimes called "distortion") `S` is sawtooth wave, `T` is triangle wave, `P` is pulse wave, `N` is noise. So to enable only noise you use `0b01`, to disable all waves you use `0b00`, for sine only you use `0b40`, for sine + triangle + pulse you use `0b46` etc. |
 | `0e5x` 🔴 | set noise mode (1 = 1-bit, 2 = metal, 4 = fixed pitch, 6 = 2 + 4 = metal + fixed pitch etc.) |
 | `0cxx` | set volume |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
