@@ -75,6 +75,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `14xx` 🔴 | set attack rate. 0-3F sets attack rate of current channel. 40-7F sets (xx - 0x40) attack rate for all channels which have the same instrument as on current channel |
 | `15xx` 🔴 | set decay rate. 0-3F sets decay rate of current channel. 40-7F sets (xx - 0x40) decay rate for all channels which have the same instrument as on current channel |
 | `20xx` 🔴 | set sustain level. 0-1F sets sustain level of current channel. 20-3F sets (xx - 0x20) sustain level for all channels which have the same instrument as on current channel |
+| `26xx` 🔴 | (works only in FM operator program) Set sustain rate. Sets sustain rate of current FM operator. |
 | `16xx` 🔴 | set release rate. 0-3F sets release rate of current channel. 40-7F sets (xx - 0x40) release rate for all channels which have the same instrument as on current channel |
 | `33xx` | set FM modulator volume (level of modulation) |
 | `340x` | set FM feedback |
@@ -103,6 +104,10 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `b7xx` 🔴 | set 4-op FM operator 2 sustain level. 0-1F sets sustain level of current channel's operator. 20-3F sets (xx - 0x20) sustain level for all channels' operators which have the same instrument as on current channel |
 | `c7xx` 🔴 | set 4-op FM operator 3 sustain level. 0-1F sets sustain level of current channel's operator. 20-3F sets (xx - 0x20) sustain level for all channels' operators which have the same instrument as on current channel |
 | `d7xx` 🔴 | set 4-op FM operator 4 sustain level. 0-1F sets sustain level of current channel's operator. 20-3F sets (xx - 0x20) sustain level for all channels' operators which have the same instrument as on current channel |
+| `a8xx` 🔴 | set 4-op FM operator 1 sustain rate. 0-3F sets sustain rate of current channel's operator. 40-7F sets (xx - 0x40) sustain rate for all channels' operators №1 which have the same instrument as on current channel |
+| `b8xx` 🔴 | set 4-op FM operator 2 sustain rate. 0-3F sets sustain rate of current channel's operator. 40-7F sets (xx - 0x40) sustain rate for all channels' operators №2 which have the same instrument as on current channel |
+| `c8xx` 🔴 | set 4-op FM operator 3 sustain rate. 0-3F sets sustain rate of current channel's operator. 40-7F sets (xx - 0x40) sustain rate for all channels' operators №3 which have the same instrument as on current channel |
+| `d8xx` 🔴 | set 4-op FM operator 4 sustain rate. 0-3F sets sustain rate of current channel's operator. 40-7F sets (xx - 0x40) sustain rate for all channels' operators №4 which have the same instrument as on current channel |
 | `a1xx` 🔴 | set 4-op FM operator 1 release rate. 0-3F sets release rate of current channel' operator. 40-7F sets (xx - 0x40) release rate for all channels' operators which have the same instrument as on current channel |
 | `b1xx` 🔴 | set 4-op FM operator 2 release rate. 0-3F sets release rate of current channel' operator. 40-7F sets (xx - 0x40) release rate for all channels' operators which have the same instrument as on current channel |
 | `c1xx` 🔴 | set 4-op FM operator 3 release rate. 0-3F sets release rate of current channel' operator. 40-7F sets (xx - 0x40) release rate for all channels' operators which have the same instrument as on current channel |
