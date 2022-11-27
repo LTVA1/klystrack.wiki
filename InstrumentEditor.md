@@ -268,3 +268,7 @@ Lets you delay a specific operator triggering. For example, if your song rate is
 
 ### CSM timer ###
 When enabled, it cycles with frequency determined by note and finetune settings. Each cycle it resets phase of operator's waves (including wavetables/samples) and resets the operator's envelope: every time envelope is put into release phase and made to decay from highest volume (so, like with SSG-EG, the only way to control volume is operator volume parameter).
+
+LOCK TO OP NOTE means that CSM timer frequency will depend on the note in pattern. E.g. if main instrument note (or FM op note in ch3 exp mode) is `C-4` and CSM timer note is `C-3` than if you play `F-4` using this instrument the CSM timer will have `F-3` frequency.
+
+**NOTE:** if you will do some e.g. portamento after that trigger CSM timer note will not change, so if you want FM op and CSM timer frequencies to be synced you would need to do the exact same CSM timer portamento too.
