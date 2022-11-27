@@ -106,15 +106,39 @@ Oscillator synchronization makes the source oscillator to reset the oscillator t
 
 Ring modulation multiplies the source waveform with the instrument waveform.
 
+## Filter ##
+
+Resembles SID filter and has a linear cutoff curve (`0` = 5 Hz, `0xFFF` = 20000 Hz, `0x800` = 10005 Hz etc.). You can select lowpass, highpass, bypass filter modes of their combinations (combined modes do not act like SID filter, this is just a sum of signals of individual modes). Resonance is amplifying cutoff frequency, 0 means no resonance, `0xF` means max resonance.
+
+Filter slope is controlling how steep the frequency responce curve slope is. The higher the slope, the more frequencies not in filter bandwidth are suppressed. If you will set big resonance on a big slope, you will have pretty damn loud noise instead of your waveform, so don't do that.
+
+## Programs ##
+
+You can have up to 32 independent instrument programs in main instrument and up to 16 for each FM operator from 4-op synth. They are executed fully independently, so program period setting, loops, jumps etc. are affecting only the program they are in. Each tick programs are executed from 0th to the last one, so the programs which have higher number may overwrite some actions performed by lower number ones.
+
+### Program number ###
+
+The number of program that is selected right now. klystrack would not allow you to increase it until your program contains some actual commands besides loop, jump etc. instructions. Programs which number is higher than the max number you can reach in instrument/FM op editor are not executed during song playback. By default only 1st program (program `0`) is executed.
+
+### Program name ###
+
+You can name each program. It is advised, if you have more than one program, to give them meaningful names like `arp`, `cutoff sweep`, `waveform`, `retrigger` etc.
+
+### Program period ###
+
+Program period specifies how many ticks does it take for the program to advance one step. The setting is individual for each program. `00` means no program execution.
+
 ## Misc ##
 
 ### Slide ###
 
 The slide parameter controls the time it takes for the previous note to change into the new note if the slide bit is set in the track data. A bigger value means shorter time.
 
-### Program period ###
+### ~~Program period~~ ###
 
-Program period specifies how many ticks does it take for the program to advance one step.
+~~Program period specifies how many ticks does it take for the program to advance one step.~~
+
+**NOTE:** From 0.10.0-alpha2 moved in different place (see upper)
 
 ### Vibrato ###
 
