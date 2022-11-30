@@ -126,7 +126,7 @@ You can name each program. It is advised, if you have more than one program, to 
 
 ### Program period ###
 
-Program period specifies how many ticks does it take for the program to advance one step. The setting is individual for each program. `00` means no program execution.
+Program period specifies how many ticks does it take for the program to advance one step. The setting is individual for each program. `00` means `01`.
 
 ## Misc ##
 
