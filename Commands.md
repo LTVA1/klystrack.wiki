@@ -42,6 +42,10 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0e1x` | fine portamento up by x |
 | `0e2x` | fine portamento down by x |
 | `0e9x` | retrigger note every x tick |
+| `2e0x` 🔴 | Oscillators phase reset on tick x (pulse/tri/noise (not in fixed noise pitch mode)/saw/sine) |
+| `2e1x` 🔴 | Noise phase reset on tick x (in fixed noise pitch mode) |
+| `2e2x` 🔴 | Wavetable phase reset on tick x |
+| `43dx` 🔴 | FM modulator phase reset on tick x |
 | `0eax` | fine fade volume down by x |
 | `0ebx` | fine fade volume up by x |
 | `34ax` 🔴 | fine fade FM modulator volume down by x |
