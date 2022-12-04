@@ -28,6 +28,7 @@
 *The rest*
 * [Importing modules](ModuleImport)
 * [Importing SIDs](ImportingSIDs)
+* [Importing MML string](ImportingMML)
 * [[Tweaks]]
 * [[FAQ]]
 
