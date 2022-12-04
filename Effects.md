@@ -10,7 +10,7 @@ Instruments can send their output to any effect channels and any channel can rec
 
 ## Reverb ##
 
-The reverb effect is a 8-tap FIR. The delay and gain of each tap can be individually set. The reverb is meant to mimic the reverb effect found in SNES, it is not meant to sound as good as more sophisticated reverbs with dozens of taps and feedback.
+The reverb effect is a 64-tap FIR. By default only 16 taps are actually processed, but you can change this number (`TAPS` setting). The delay and gain of each tap can be individually set. The reverb is meant to mimic the reverb effect found in SNES, it is not meant to sound as good as more sophisticated reverbs with dozens of taps and feedback.
 
 The spread parameter controls the stereo separation of taps. It is relative to the overall delay of the tap. Early taps will have less separation.
 
@@ -20,7 +20,7 @@ Use the buttons to quickly mute or enable individual taps or to snap the delay t
 
 ## Crush ##
 
-The crush effect simply drops the bit depth of the output signal (BITS) and downsamples (DSMP) the sample rate. This produces ringing artifacts in the sound especially for low volumes and high pitches.
+The crush effect simply drops the bit depth of the output signal (BITS) and downsamples (DSMP) the sample rate. This produces ringing artifacts in the sound especially for low volumes and high pitches. Can be used to mimic e.g. NES triangle (although you can just generate 32-step wavetable with disabled interpolation), C64 crunchy samples, N163/Gameboy wavetables etc.
 
 ## Stereo chorus ##
 
