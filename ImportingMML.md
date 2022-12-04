@@ -33,4 +33,4 @@ OPL (not supported now)
     11  5  2  2 29   0  0   0   0   1  0
     12  8  6  1  0   0  1   1   1   1  0
 ```
-`AMS` and `KS` parameters are not supported, but you can manually enbale operators' tremolo and envelope key scaling functions to mimic them.
+`AMS` and `KS` parameters are not supported, but you can manually enable operators' tremolo and envelope key scaling functions to mimic them.
