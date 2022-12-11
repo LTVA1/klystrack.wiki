@@ -18,10 +18,12 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `75xx` 🔴 | set 2nd external arpeggio note. If multiosc is enabled sets 3rd chord note from pattern. 3rd note = 1st note + xx. |
 | `30xx` 🔴 | set noise note (in fixed pitch mode). The note is absolute and is not affected by vibrato/instrument base note/slide/arpeggio/etc but is affected by 1/4th frequency divider. Useful for AY-like instruments where noise pitch is independent from tone generator. |
 | `40xx` | set absolute arpeggio note (final played note = absolute arpeggio note + vibrato etc.) |
-| `01xx`  | portamento up |
-| `02xx` | portamento down |
-| `03xx` | slide to note with speed xx |
+| `01xx` | portamento up (note fraction: `0101` means 4/256th of semitone up each tick) |
+| `02xx` | portamento down (note fraction: `0201` means 4/256th of semitone down each tick) |
+| `03xx` | slide to note with speed xx (note fraction: `xx`/256th of semitone each tick) |
 | `04xy` | vibrato with speed of x and depth of y (in klystrack-plus if x and y are 0 return to instrument parameters) |
+| `05xx` | portamento up (period: it works with direct frequency values rather than note fractions, so e.g. `0520` will slide up faster on low frequencies (notes) and slower on high ones). The "period" way is how old trackers actually execute portamento/slide commands. |
+| `06xx` | portamento down (period: it works with direct frequency values rather than note fractions, so e.g. `0620` will slide down faster on low frequencies (notes) and slower on high ones) |
 | `24xy` 🔴 | tremolo with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
 | `25xy` 🔴 | PWM with speed of x and depth of y (00 = off) |
 | `27xy` 🔴 | FM modulator vibrato with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
@@ -39,8 +41,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `3cxx` 🔴 | Set envelope key scaling level (00 = off) |
 | `3dxx` 🔴 | Set FM modulator envelope key scaling level (00 = off) |
 | `0dxx` | jump to pattern position xx (in current pattern only), makes pattern looping possible |
-| `0e1x` | fine portamento up by x |
-| `0e2x` | fine portamento down by x |
+| `0e1x` | fine portamento up by x (note fraction: `0e11` means 1/256th of semitone up) |
+| `0e2x` | fine portamento down by x (note fraction: `0e21` means 1/256th of semitone down) |
 | `0e9x` | retrigger note every x tick |
 | `2e0x` 🔴 | Oscillators phase reset on tick x (pulse/tri/noise (not in fixed noise pitch mode)/saw/sine) |
 | `2e1x` 🔴 | Noise phase reset on tick x (in fixed noise pitch mode) |
