@@ -246,7 +246,7 @@ Lets you set one of 13 algorithms. In upper left corner of algorithm scheme wind
 Sets master volume for 4-op synth output. The master volume does not affect the shape of output, it just makes it louder or quieter.
 
 ### Use instrument program ###
-Allows you to rule all operators from main instrument program, so a lot of effects will change operators' corresponding parameters. If disabled, each operator can be controlled from its respective program.
+Allows you to rule all operators from main instrument program(s), so a lot of effects will change operators' corresponding parameters. If disabled, each operator can be controlled only from its respective program(s).
 
 ### Bypass main instrument filter ###
 Allows you to route 4OP FM signal around main instrument filter, so it does not affect how 4OP FM sounds. Useful if you want to e.g. combine classic C64 bass with lowpass filter cutoff sweep and some 4OP Genesis-style bass: if this option is selected, filter sweep would not affect FM part of the sound.
