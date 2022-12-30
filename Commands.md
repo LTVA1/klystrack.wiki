@@ -41,8 +41,10 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `3cxx` 🔴 | Set envelope key scaling level (00 = off) |
 | `3dxx` 🔴 | Set FM modulator envelope key scaling level (00 = off) |
 | `0dxx` | jump to pattern position xx (in current pattern only), makes pattern looping possible |
-| `0e1x` | fine portamento up by x (note fraction: `0e11` means 1/256th of semitone up) |
-| `0e2x` | fine portamento down by x (note fraction: `0e21` means 1/256th of semitone down) |
+| `2e3x` 🔴 | fine portamento up by x (note fraction: `2e31` means 4/256th of semitone up). Runs only at 1st tick of program/pattern step. |
+| `2e4x` 🔴 | fine portamento down by x (note fraction: `2e41` means 4/256th of semitone down). Runs only at 1st tick of program/pattern step. |
+| `0e1x` | extra fine portamento up by x (note fraction: `0e11` means 1/256th of semitone up). Runs only at 1st tick of program/pattern step. |
+| `0e2x` | extra fine portamento down by x (note fraction: `0e21` means 1/256th of semitone down). Runs only at 1st tick of program/pattern step. |
 | `0e9x` | retrigger note every x tick |
 | `2e0x` 🔴 | Oscillators phase reset on tick x (pulse/tri/noise (not in fixed noise pitch mode)/saw/sine) |
 | `2e1x` 🔴 | Noise phase reset on tick x (in fixed noise pitch mode) |
