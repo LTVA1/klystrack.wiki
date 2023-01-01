@@ -76,6 +76,8 @@ If RELATIVE is checked, all volume commands will be relative to the volume. That
 
 E.V. lets you set exponential volume scale instead of default linear one. Exponential volume is used by AY and a lot of FM chips. Linear is used by NES and Gameboy. ATK, DEC and REL let you change shape of corresponding envelope sections. Attack is curved upwards as on OPL3/OPL4 chips.
 
+You can use custom volume envelope (see below).
+
 ## Buzzer ##
 
 The buzzer effect emulates the common technique from the YM2149 sound chip. The sound chip had a very simple envelope that had the (relatively unique) ability to repeat the envelope curve indefinitely.
@@ -227,8 +229,47 @@ Use `Space` to combine the currently selected command with the command that is d
 
 Note how the second column doesn't follow the leftmost column as it did in the previous examples. This is because some of the commands are no longer executed separately. Also note that the jump is to the number in the _leftmost_ column.
 
+# Envelope editor #
+![https://github.com/LTVA1/klystrack/blob/master/envelope_editor.png](https://github.com/LTVA1/klystrack/blob/master/envelope_editor.png)
+
+Works mostly like FastTracker II envelope editor but envelopes are running on sound engine rate (around 44 kHz), not on tracker rate (usually 50 or 60 Hz), thus they are much smoother.
+
+Envelope points placement resolution is 1/100th of a second.
+
+### Enable envelope ###
+
+Allows you to enable one of the envelopes. Note that enabling volume envelope overrides the ADSR envelope, and thus its parameters are no longer affecting the sound (except VOLUME).
+
+### Fadeout ###
+
+When the release is triggered, the envelope starts to "fade" if fadeout number is higher than 0. The bigger the number is, the faster the envelope fades out. For volume envelope this means just the decrease in volume, for panning envelope this means that envelope is affecting the panning less and less.
+
+**Note:** Panning envelope is "centered" around whatever panning you choose, so it is affected by channel default panning and `17xx`, `18xx` and `19xx` commands executed both from instrument program and pattern.
+
+### Zoom ###
+
+Allows you to zoom in or out for more convenient envelope editing.
+
+### Editor window ###
+
+Click on the dot to select it. In upper right corner you will see the information about the point. Drag the point around to change its position.
+
+### Add, Delete ###
+
+Add or delete the dot. If you select the last dot the new dot will be created with small offset to the right from selected dot. Otherwise it will be created at the center of the line between selected and next dot.
+
+### Sustain ###
+
+Specifies the dot on which envelope will stop. It will continue its execution after release is triggered.
+
+### Loop ###
+
+Specifies loop begin and loop end points. When envelope reaches loop end point it jumps to loop begin one.
+
+**Note:** If sustain and loop are not used, envelope stops at last point.
+
 # 4-op FM editor #
-![https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png](https://github.com/LTVA1/klystrack/blob/master/4op_editor.png)
+![https://github.com/LTVA1/klystrack/blob/master/4op_editor.png](https://github.com/LTVA1/klystrack/blob/master/4op_editor.png)
 
 You can open it by clicking "OPEN MENU" button next to 4-OP checkbox.
 
