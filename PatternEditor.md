@@ -14,6 +14,8 @@ C-4 00 80 LSVT 0000 <--- track command (you can click on arrow button at the top
 
 If a note is set for a pattern step, a new note will be played when the player position hits the row. The instrument column tells which instrument to use. The note will continue to play until the volume is set to zero, the envelope fades out or a note-off command (key `1`) is encountered in the note column.
 
+If you place new notes without any instrument number, they will play with the last instrument you have used on the channel (or, if no instrument was used since the start of klystrack, not play at all). You can use direct ADSR control commands with this quirk: in klystrack-plus ADSR params are reset only when a note has an instrument number on the same row, so you can play several notes in a row with envelope change command in effect, and this command is placed only at the beginning of your desired interval.
+
 The legato, slide, vibrato and tremolo columns (set with `1`) tell klystrack to enable vibrato, tremolo or slide from the previously played note. Note that enabling slide without legato will still trigger the note (it will simply start from the previous note and slide to the new pitch), the envelope will be set to attack phase. With legato, the slide will audibly continue from the previous pitch and volume. The slide, vibrato and tremolo can also be enabled using a [command](https://github.com/LTVA1/klystrack/wiki/Commands).
 
 The [track commands](https://github.com/LTVA1/klystrack/wiki/Commands) modify the sound with effects like portamento, vibrato or volume fade. A command doesn't need a note or instrument set, the following first triggers a note and does a pitch bend down while triggering key release:
