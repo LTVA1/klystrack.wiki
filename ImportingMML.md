@@ -4,7 +4,7 @@ Harsh sounds like e-guitar riffs are most likely to be imported wrong.
 
 ## Format ##
 
-As for `0.10.0-alpha2` version, only PMD dialect is supported. It is recommended to format strings like this before attempting to import them (one-line string will not be parsed correctly for now):
+As for `0.10.0-alpha3` version, only PMD dialect is supported. It is recommended to format strings like this before attempting to import them (one-line string will not be parsed correctly for now):
 
 OPN
 
