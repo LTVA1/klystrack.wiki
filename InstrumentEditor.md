@@ -6,6 +6,8 @@ The instrument editor view shows parameters that control the sound synthesis and
 
 ![https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png](https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png)
 
+![https://github.com/LTVA1/klystrack/blob/master/instrument_editor.png](https://github.com/LTVA1/klystrack/blob/master/instrument_editor_fm.png)
+
 ## Attributes ##
 
 ### Base note ###
