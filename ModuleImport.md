@@ -8,7 +8,7 @@ Some effects are converted but because Protracker works on sample periods and no
 
 # FastTracker II #
 
-Song data is loaded, however multisample instruments only load the first sample.
+Song data is loaded, however multisample instruments only load the first sample. Pitch bends speed most likely will be off, but almost all effects are imported.
 
 # AHX #
 
