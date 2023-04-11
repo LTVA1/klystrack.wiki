@@ -7,7 +7,7 @@
   * [Sound synthesis](https://github.com/LTVA1/klystrack/wiki/InstrumentEditor), no samples required (but you can use them too)
   * [Wavetable](https://github.com/LTVA1/klystrack/wiki/Wavetable) for combining sampled sound and sound synthesis
   * Waveform generator for generating custom waveforms (wavetables or one-cycle samples)
-  * [Instrument programs](https://github.com/LTVA1/klystrack/wiki/InstrumentEditor#Instrument_program) suitable for arpeggio or more complex patches
+  * [Instrument programs](https://github.com/LTVA1/klystrack/wiki/InstrumentEditor#programs) suitable for arpeggio or more complex patches
   * Envelope, ring modulation, filter and more for each channel
   * FM synthesis using the wavetable or built-in waves, up to 6 operators per channel (2-op + 4-op)
   * Stereo output with wave export, export separate tracks for mixing
