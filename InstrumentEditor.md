@@ -238,6 +238,8 @@ Works mostly like FastTracker II envelope editor but envelopes are running on so
 
 Envelope points placement resolution is 1/100th of a second.
 
+Each 4-op FM operator has an envelope identical to this one. Operator's envelope editors can be accessed in 4-op menu.
+
 ### Enable envelope ###
 
 Allows you to enable one of the envelopes. Note that enabling volume envelope overrides the ADSR envelope, and thus its parameters are no longer affecting the sound (except VOLUME).
