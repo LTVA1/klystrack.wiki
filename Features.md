@@ -9,7 +9,7 @@
   * Waveform generator for generating custom waveforms (wavetables or one-cycle samples)
   * [Instrument programs](InstrumentEditor#Instrument_program.md) suitable for arpeggio or more complex patches
   * Envelope, ring modulation, filter and more for each channel
-  * FM synthesis using the wavetable or built-in waves, up to 6 operators per channel
+  * FM synthesis using the wavetable or built-in waves, up to 6 operators per channel (2-op + 4-op)
   * Stereo output with wave export, export separate tracks for mixing
   * Reverb, distortion, chorus and other [effects](Effects.md)
   * [Song import](ModuleImport.md) for Protracker, Fasttracker II (with samples), AHX (including instruments), SID (imports earlier Hubbard tunes) and the Cave Story music format
