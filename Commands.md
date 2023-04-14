@@ -75,6 +75,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `1dxx` | set global volume, works similar to `0cxx` |
 | `1fxx` | set play rate to xx (`0x00XX` in klystrack-plus) |
 | `43xx` 🔴 | set play rate higher byte to xx (`0xXX00`). Note that rate is capped at 44100 so if your desired value (desired higher byte + current lower byte) is bigger it won't be set. |
+| `2e5x` 🔴 | toggle filter (`2e50` disables filter, `2e51`-`2e5f` enables filter). Mostly added for `.fzt` modules correct import. |
 | `21xx` | filter cutoff up |
 | `22xx` | filter cutoff down |
 | `29xx` | set cutoff |
