@@ -36,7 +36,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `4axy` 🔴 | Fade FM modulator volume up by x, down by y |
 | `0bxx` | set waveform. xx is a hex number, 7 lower bits of which are controlling different waves: `SINE WAVE LFSR S T P N`, where `SINE` is sine wave, `WAVE` is wavetable entry (wavetable/sample), `LFSR` is POKEY LFSR (sometimes called "distortion"), `S` is sawtooth wave, `T` is triangle wave, `P` is pulse wave, `N` is noise. So to enable only noise you use `0b01`, to disable all waves you use `0b00`, for sine only you use `0b40`, for sine + triangle + pulse you use `0b46` etc. |
 | `0e5x` 🔴 | set noise mode (1 = 1-bit, 2 = metal, 4 = fixed pitch, 6 = 2 + 4 = metal + fixed pitch etc.) |
-| `0cxx` | set volume |
+| `0cxx` | set volume (obeys `RELATIVE` flags in instrument/FM op editor) |
+| `76xx` 🔴 | set absolute volume (does not obey `RELATIVE` flags in instrument/FM op editor). Use with caution when ruling FM ops from main instrument program, because even the ops that are silent will be enabled! To avoid this, disable all waveforms for FM ops which you want to be silent in any case. |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
 | `38xx` 🔴 | Set FM modulator volume key scaling level (00 = off) |
 | `3cxx` 🔴 | Set envelope key scaling level (00 = off) |
