@@ -27,6 +27,7 @@
 
 *The rest*
 * [Importing modules](ModuleImport)
+* [Exporting modules](ModuleExport)
 * [Importing SIDs](ImportingSIDs)
 * [Importing MML string](ImportingMML)
 * [[Tweaks]]
