@@ -29,4 +29,4 @@ Simple note data import without samples.
 
 Attempts to load as perfect as possible (since Flizzer Tracker has a lot of klystrack code). The differences may be in volume and filter sound texture which may require further manual adjustment. Samples are converted to usual klystrack 16-bit signed mono PCM, so the module with long samples will weigh more than `.fzt` source file.
 
-`Filter resonance up` and `filter resonance down` commands are not supported.
+`Filter resonance up` and `filter resonance down` commands are not supported. Envelope timings may differ, they are imported with minimum difference search algorithm.
