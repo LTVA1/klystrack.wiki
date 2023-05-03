@@ -2,7 +2,7 @@ This is a fictional chip regitsers map. CYD comes from the name of klystrack sou
 
 ## Chip
 
-CYD chip has 64 channels, al equal in functionality. Every channel has 0.5KiB (512) of 8-bit hardware registers. Chip connects to the main control device of your choice via 8-bit data bus and 16-bit address bus. Input clock frequency can vary from 0.5 MHz to 100 MHz. You must hold signals on data and address buses for at least 1 cycle in order for chip to actually read the data.
+CYD chip has 128 channels, al equal in functionality. Every channel has 0.5KiB (512) of 8-bit hardware registers. Chip connects to the main control device of your choice via 8-bit data bus and 16-bit address bus. Input clock frequency can vary from 0.5 MHz to 100 MHz. You must hold signals on data and address buses for at least 1 cycle in order for chip to actually read the data.
 
 Channels' registers banks come one after another. The last 4 registers (e.g. `$1FC-$1FF` for channel 0) contain output of that channel in `Sint32` variable form. Registers `$FFF7-$FFFB` contain overall output data from all channels in the same format.
 
