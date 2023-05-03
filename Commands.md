@@ -61,9 +61,10 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0edx` | start playing current note on tick x (note delay) |
 | `0eex` 🔴 | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
 | `0e0x` 🔴 | set sine wave phase shift (in (pi / 8) * x increment). Works only with built-in sine wave (does not work with sample / wavetable) |
-| `0fxy` | set play speeds to x and y. if x is 0, set both to y. In instrument program works as `0fxx` where `xx` is program period (how many ticks it takes the program to advance to the next step) |
-| `41xx` 🔴 | set play speed 1 to xx |
-| `42xx` 🔴 | set play speed 2 to xx |
+| `0fxy` | set play speeds to x and y. if x is 0, set both to y. In instrument program works as `0fxx` where `xx` is program period (how many ticks it takes the program to advance to the next step). If both x and y are 0 or only y is 0, does not change anything. With any param disables groove. |
+| `41xx` 🔴 | set play speed 1 to xx. If xx is zero, does not change speed. With any param disables groove. |
+| `42xx` 🔴 | set play speed 2 to xx. If xx is zero, does not change speed. With any param disables groove. |
+| `90xx` 🔴 | set groove. Sets groove only if groove is not empty and if its number is valid (xx < 64) |
 | `10xy` | set external arpeggio notes (used with 00f0 and 00f1 in the program) |
 | `11xx` | portamento up by one semitone |
 | `12xx` | portamento down by one semitone |
@@ -80,6 +81,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `22xx` | filter cutoff down |
 | `29xx` | set cutoff |
 | `2axx` | set resonance |
+| `91xx` 🔴 | resonance up |
+| `92xx` 🔴 | resonance down |
 | `2bxx` | set filter type |
 | `0e3x` 🔴 | set filter slope |
 | `2cxx` | combined set filter cutoff and type (`0x00..0x7F` = lowpass, `0x80..0xFF` = highpass, similar to AHX command `4xx`) |
