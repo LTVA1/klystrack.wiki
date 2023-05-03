@@ -12,4 +12,4 @@
   * FM synthesis using the wavetable or built-in waves, up to 6 operators per channel (2-op + 4-op)
   * Stereo output with wave export, export separate tracks for mixing
   * Reverb, distortion, chorus and other [effects](https://github.com/LTVA1/klystrack/wiki/Effects)
-  * [Song import](https://github.com/LTVA1/klystrack/wiki/ModuleImport) for Protracker, Fasttracker II (with samples), AHX (including instruments), SID (imports earlier Hubbard tunes) and the Cave Story music format
+  * [Song import](https://github.com/LTVA1/klystrack/wiki/ModuleImport) for Protracker, Fasttracker II (with samples), AHX (including instruments), SID (imports earlier Hubbard tunes), Flizzer Tracker and the Cave Story music format
