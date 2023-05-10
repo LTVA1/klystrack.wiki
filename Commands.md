@@ -88,7 +88,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `2bxx` | set filter type |
 | `0e3x` 🔴 | set filter slope |
 | `2cxx` | combined set filter cutoff and type (`0x00..0x7F` = lowpass, `0x80..0xFF` = highpass, similar to AHX command `4xx`) |
-| `2dxx` | jump to the end of the current pattern |
+| `2dxx` | jump to the end of the current pattern (`2d00`) or (only in klystrack-plus) jump `xx` steps beyond the end of the pattern. Analog of `Dxx` Protracker command but works even if you jump through several patterns located after the one you place the command in (works in global song coordinates) |
 | `14xx` 🔴 | set attack rate. 0-3F sets attack rate of current channel. 40-7F sets (xx - 0x40) attack rate for channels which have the same instrument as on current channel for current channel and all channels that are to the left from current channel |
 | `15xx` 🔴 | set decay rate. 0-3F sets decay rate of current channel. 40-7F sets (xx - 0x40) decay rate for channels which have the same instrument as on current channel for current channel and all channels that are to the left from current channel |
 | `20xx` 🔴 | set sustain level. 0-1F sets sustain level of current channel. 20-3F sets (xx - 0x20) sustain level for channels which have the same instrument as on current channel for current channel and all channels that are to the left from current channel |
