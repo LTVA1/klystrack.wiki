@@ -8,6 +8,8 @@ The commands generally follow a pattern: the first two digits tell the action an
 
 Commands that are only in klystrack-plus are marked with 🔴. Commands that can be entered only in instrument macro (klystrack) or work only in it but can still be entered in pattern (klystrack-plus) are marked with ⬤.
 
+Loop commands for instrument/FM op program support nested loops, max nestedness level is 4.
+
 _`xx`, `yy`, `zz` = parameter to command_
 
 | **Command** | **Description** |
