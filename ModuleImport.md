@@ -30,3 +30,11 @@ Simple note data import without samples.
 Attempts to load as perfect as possible (since Flizzer Tracker has a lot of klystrack code). The differences may be in volume and filter sound texture which may require further manual adjustment. Samples are converted to usual klystrack 16-bit signed mono PCM, so the module with long samples will weigh more than `.fzt` source file.
 
 Envelope timings may differ, they are imported with minimum difference search algorithm. Vibrato and PWM speeds may differ significantly.
+
+# FamiTracker #
+
+`.ftm`, `.0cc`, `.dnm` files are supported except, maybe, very old `.ftm` ones (you can try to re-save them in Dn-FamiTracker). VRC7 instruments are not supported. A lot of weird or chip-specific effects are not supported. You may encounter effect spam in imported data, that's because FamiTracker effects work differently, and to resemble their behaviour the effect spam is used.
+
+If klystrack freezes for more then 10-15 seconds during import, it means that it crashed because (most likely) file is corrupt.
+
+`.eft` files are supported, vut support is very limited. Most likely klystrack will crash while trying to import them (the reason is because I don't have the most recent E-FamiTracker source code to use it as a reference).
