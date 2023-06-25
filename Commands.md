@@ -24,7 +24,9 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `01xx` | portamento up (note fraction: `0101` means 4/256th of semitone up each tick) |
 | `02xx` | portamento down (note fraction: `0201` means 4/256th of semitone down each tick) |
 | `03xx` | slide to note with speed xx (note fraction: `xx`/256th of semitone each tick) |
-| `2fxx` 🔴 | fast slide to note with speed xx (note fraction: `xx`/16th of semitone each tick; 16 times faster than `03xx`) |
+| `96xy` 🔴 | slide `y` semitones up with speed `x` (note fraction: `x`/4th of semitone each tick) |
+| `97xy` 🔴 | slide `y` semitones down with speed `x` (note fraction: `x`/4th of semitone each tick) |
+| `2fxx` 🔴 | fast slide to note with speed xx (note fraction: `xx`/16th of semitone each tick; hence it's 16 times faster than `03xx`) |
 | `04xy` | vibrato with speed of x and depth of y (in klystrack-plus if x and y are 0 return to instrument parameters) |
 | `05xx` | portamento up (frequency: it works with direct frequency values rather than note fractions, so e.g. `0520` will slide up faster on low frequencies (notes) and slower on high ones). The "period" way (1 / frequency, so the higher the note the faster it works) is how old Amiga trackers actually execute portamento/slide commands. |
 | `06xx` | portamento down (frequency: it works with direct frequency values rather than note fractions, so e.g. `0620` will slide down faster on low frequencies (notes) and slower on high ones) |
