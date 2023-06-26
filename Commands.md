@@ -53,7 +53,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `2e4x` 🔴 | fine portamento down by x (note fraction: `2e41` means 4/256th of semitone down). Runs only at 1st tick of program/pattern step. |
 | `0e1x` | extra fine portamento up by x (note fraction: `0e11` means 1/256th of semitone up). Runs only at 1st tick of program/pattern step. |
 | `0e2x` | extra fine portamento down by x (note fraction: `0e21` means 1/256th of semitone down). Runs only at 1st tick of program/pattern step. |
-| `2e7x` 🔴 | glissando control (similar to Protracker `E3x`). `0` disables glissando and `1`-`F` enable it. Glissando can be set per FM op in their macros or for the whole instrument from pattern (or from instrument program if ops use it). Glissando ruins any finetune and vibrato since it crops the note fraction data and sets the note to nearest *lower* semitone, so don't forget to disable it. |
+| `2e7x` 🔴 | glissando control (similar to Protracker `E3x`). `0` disables glissando and `1`-`F` enable it. Glissando can be set per FM op in their macros or for the whole instrument from pattern (or from instrument program if ops use it). |
 | `0e9x` | retrigger note every x tick |
 | `2e0x` 🔴 | Oscillators phase reset on tick x (pulse/tri/noise (not in fixed noise pitch mode)/saw/sine) |
 | `2e1x` 🔴 | Noise phase reset on tick x (in fixed noise pitch mode) |
