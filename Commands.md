@@ -163,6 +163,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `3f0x` | set buzz shape (0-3) |
 | `39xx` | set buzz finetune (0x80 = 0, 0x00 = -128, 0xff = 127) |
 | `3axx` | set buzz semitune (0x80 = 0, 0x00 = -128, 0xff = 127) |
+| `2e8x` 🔴 | toggle buzz: enable buzz on tick `x` (`2e81`-`2e8F`); disable buzz (`2e80`) |
 | `3bxx` | set global wavetable sample |
 | `9bxx` 🔴 | set local sample (if present) |
 | `5xxx` | start wavetable sample at offset xxx (0-fff, 0-100% of sample length). In klystrack-plus, if wave is looped, this command sets starting point from which sample will loop at every its cycle, in pingpong mode it will change playback direction at this point instead of "begin" point set in wavetable window. |
