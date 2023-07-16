@@ -33,7 +33,7 @@ Envelope timings may differ, they are imported with minimum difference search al
 
 # FamiTracker #
 
-`.ftm`, `.0cc`, `.dnm` files are supported except, maybe, very old `.ftm` ones (you can try to re-save them in Dn-FamiTracker). VRC7 instruments are not supported. A lot of weird or chip-specific effects are not supported. You may encounter effect spam in imported data, that's because FamiTracker effects work differently, and to resemble their behaviour the effect spam is used.
+`.ftm`, `.0cc`, `.dnm` files are supported except, maybe, very old `.ftm` ones (you can try to re-save them in Dn-FamiTracker). VRC7 instruments are not supported. A lot of weird or chip-specific effects are not supported. FDS FM not supported. VRC7 instruments not supported, left as generic pulse 2A03 instruments. You may encounter effect spam in imported data, that's because FamiTracker effects work differently, and to resemble their behaviour the automatic effect spam is used (e.g. portamento and hardware sweep, volume fade).
 
 If klystrack freezes for more then 10-15 seconds during import, it means that it crashed because (most likely) file is corrupt.
 
