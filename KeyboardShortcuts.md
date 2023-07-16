@@ -18,6 +18,7 @@
 | Shift+F6 | loop patterns at cursor |
 | F8 | stop |
 | F9/F10 | octave down/up |
+| F11 🔴 | open/close song message editor |
 | Ctrl+0..9 | Set edit jump (number of rows pattern editor advances when data is entered) |
 | CTRL+n | new song |
 | CTRL+s/o | save/open song |
