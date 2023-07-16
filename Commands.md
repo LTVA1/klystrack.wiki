@@ -26,7 +26,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `03xx` | slide to note with speed xx (note fraction: `xx`/256th of semitone each tick) |
 | `96xy` 🔴 | slide `y` semitones up with speed `x` (note fraction: `x`/4th of semitone each tick) |
 | `97xy` 🔴 | slide `y` semitones down with speed `x` (note fraction: `x`/4th of semitone each tick) |
-| `98xy` 🔴 | Transpose note `y` semitones after `x` ticks. MSB of the parameter tells the direction: if it is 0 transpose up, if it is 1 transpose down. So `988F` immediately transposes 15 semitones down, and `987F` transposes 15 semitones up after 7 ticks. |
+| `98xy` 🔴 | Transpose note `y` semitones after `x` ticks. MSB of the parameter tells the direction: if it is 0 transpose up, if it is 1 transpose down. So `988F` immediately transposes 15 semitones down, and `987F` transposes 15 semitones up after 7 ticks. A 1 to 1 copy of FamiTracker `Txy` command. |
 | `2fxx` 🔴 | fast slide to note with speed xx (note fraction: `xx`/16th of semitone each tick; hence it's 16 times faster than `03xx`) |
 | `04xy` | vibrato with speed of x and depth of y (in klystrack-plus if x and y are 0 return to instrument parameters) |
 | `05xx` | portamento up (frequency: it works with direct frequency values rather than note fractions, so e.g. `0520` will slide up faster on low frequencies (notes) and slower on high ones). The "period" way (1 / frequency, so the higher the note the faster it works) is how old Amiga trackers actually execute portamento/slide commands. |
