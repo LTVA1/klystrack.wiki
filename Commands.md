@@ -33,6 +33,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `06xx` | portamento down (frequency: it works with direct frequency values rather than note fractions, so e.g. `0620` will slide down faster on low frequencies (notes) and slower on high ones) |
 | `24xy` 🔴 | tremolo with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
 | `25xy` 🔴 | PWM with speed of x and depth of y (00 = off) |
+| `99xy` 🔴 | Panbrello with speed of x and depth of y (00 = off). Panbrello is like vibrato/tremolo but for position in stereo field, so your channel sound wanders back and forth between left and right. Depth means how "far" left and right it goes. Command obeys channel panning and caps at hard left/hard right positions if you set max depth and pan the channel left/right with default panning (channel header) |
 | `27xy` 🔴 | FM modulator vibrato with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
 | `28xy` 🔴 | FM modulator tremolo with speed of x and depth of y (if x and y are 0 return to instrument parameters) |
 | `07xx` | pulse width down |
