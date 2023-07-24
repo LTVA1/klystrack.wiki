@@ -79,6 +79,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `17xx` | slide panning to left by xx |
 | `18xx` | set stereo panning to xx, 0 = left, 64 = center, 128 = right (0 = left, 128 = center, 255 = right in klystrack-plus) |
 | `19xx` | slide panning to right by xx |
+| `2e9x` 🔴 | fine panning slide to left |
+| `2eax` 🔴 | fine panning slide to right |
 | `1axx` | fade global volume, works similar to `0axx` |
 | `1cxx` | set channel volume, works similar to `0cxx` |
 | `1dxx` | set global volume, works similar to `0cxx` |
