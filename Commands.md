@@ -19,7 +19,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `74xx` 🔴 | set 1st external arpeggio note. If multiosc is enabled sets 2nd chord note from pattern (1st chord note is the actual note in pattern). 2nd note = 1st note + xx. |
 | `75xx` 🔴 | set 2nd external arpeggio note. If multiosc is enabled sets 3rd chord note from pattern. 3rd note = 1st note + xx. |
 | `30xx` 🔴 | set noise note (in fixed pitch mode). The note is absolute and is not affected by vibrato/instrument base note/slide/arpeggio/etc but is affected by 1/4th frequency divider. Useful for AY-like instruments where noise pitch is independent from tone generator. |
-| `93xx` 🔴 | set pitch detune. `9300` means -128/256th of semitone, `93ff` means +127/256th of semitone. The effect still works no matter what you do afterwards (e.g. portamento, arpeggio etc.), and new note trigger does not reset it. `9380` sets 0 detune so it can be used to switch off whatever detune you set up earlier. |
+| `93xx` 🔴 | set pitch detune. `9300` means -1 semitone, `93ff` means +254/256th of semitone. The effect still works no matter what you do afterwards (e.g. portamento, arpeggio etc.), and new note trigger does not reset it. `9380` sets 0 detune so it can be used to switch off whatever detune you set up earlier. |
 | `40xx` | set absolute arpeggio note (final played note = absolute arpeggio note + vibrato etc.) |
 | `01xx` | portamento up (note fraction: `0101` means 4/256th of semitone up each tick) |
 | `02xx` | portamento down (note fraction: `0201` means 4/256th of semitone down each tick) |
