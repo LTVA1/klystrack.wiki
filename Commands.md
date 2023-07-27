@@ -57,6 +57,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0e2x` | extra fine portamento down by x (note fraction: `0e21` means 1/256th of semitone down). Runs only at 1st tick of program/pattern step. |
 | `2e7x` 🔴 | glissando control (similar to Protracker `E3x`). `0` disables glissando and `1`-`F` enable it. Glissando can be set per FM op in their macros or for the whole instrument from pattern (or from instrument program if ops use it). |
 | `0e9x` | retrigger note every x tick |
+| `e9xx` 🔴 | retrigger note every xx tick (extended tick range) |
 | `2e0x` 🔴 | Oscillators phase reset on tick x (pulse/tri/noise (not in fixed noise pitch mode)/saw/sine) |
 | `2e1x` 🔴 | Noise phase reset on tick x (in fixed noise pitch mode) |
 | `2e2x` 🔴 | Wavetable phase reset on tick x |
@@ -66,7 +67,9 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `34ax` 🔴 | fine fade FM modulator volume down by x |
 | `34bx` 🔴 | fine fade FM modulator volume up by x |
 | `0ecx` | set volume to zero on tick x (note cut) |
+| `ecxx` 🔴 | set volume to zero on tick xx (note cut, extended tick range) |
 | `0edx` | start playing current note on tick x (note delay) |
+| `edxx` 🔴 | start playing current note on tick xx (note delay, extended tick range) |
 | `0eex` 🔴 | set oscillators' mix mode (default is bitwise AND, to get e.g. pulse+tri wave as in Fearofdark songs select SUM etc.) |
 | `0e0x` 🔴 | set sine wave phase shift (in (pi / 8) * x increment). Works only with built-in sine wave (does not work with sample / wavetable) |
 | `0fxy` | set play speeds to x and y. if x is 0, set both to y. In instrument program works as `0fxx` where `xx` is program period (how many ticks it takes the program to advance to the next step). If both x and y are 0 or only y is 0, does not change anything. With any param disables groove. |
@@ -171,7 +174,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `3bxx` | set global wavetable sample |
 | `9bxx` 🔴 | set local sample (if present) |
 | `5xxx` | start wavetable sample at offset xxx (0-fff, 0-100% of sample length). In klystrack-plus, if wave is looped, this command sets starting point from which sample will loop at every its cycle, in pingpong mode it will change playback direction at this point instead of "begin" point set in wavetable window. |
-| `exxx` 🔴 | Set wave end point. If wave is looped, this command sets ending point up to which sample will loop at every its cycle, in pingpong mode it will change playback direction at this point instead of "end" point set in wavetable window. e000 means that sample ends where it should (e.g. if sample is 256 steps long and "end" is set at 255), e400 means that sample playback stops at 75% point, e800 means only first half is played etc. |
+| `e0xx` 🔴 | Set wave end point. If wave is looped, this command sets ending point up to which sample will loop at every its cycle, in pingpong mode it will change playback direction at this point instead of "end" point set in wavetable window. `e000` means that sample ends where it should (e.g. if sample is 256 steps long and "end" is set at 255), `e040` means that sample playback stops at 75% point, `e080` means only first half is played etc. |
 | `44xx` 🔴 | Wave start point up |
 | `45xx` 🔴 | Wave start point down |
 | `0e6x` 🔴 | Wave start point up (fine). All these "fine" commands give you 65535 discrete steps for the offset or end point. |
