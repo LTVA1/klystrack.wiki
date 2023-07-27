@@ -42,6 +42,18 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `2eex` 🔴 | set panbrello shape |
 | `2efx` 🔴 | set FM modulator vibrato shape |
 | `34fx` 🔴 | set FM modulator tremolo shape |
+| `9axx` 🔴 | set vibrato speed |
+| `9dxx` 🔴 | set tremolo speed |
+| `9fxx` 🔴 | set PWM speed |
+| `78xx` 🔴 | set panbrello speed |
+| `7exx` 🔴 | set FM modulator vibrato speed |
+| `e1xx` 🔴 | set FM modulator tremolo speed |
+| `9cxx` 🔴 | set vibrato depth |
+| `9exx` 🔴 | set tremolo depth |
+| `77xx` 🔴 | set PWM depth |
+| `79xx` 🔴 | set panbrello depth |
+| `7fxx` 🔴 | set FM modulator vibrato depth |
+| `e2xx` 🔴 | set FM modulator tremolo depth |
 | `07xx` | pulse width down |
 | `08xx` | pulse width up |
 | `09xx` | set pulse width |
