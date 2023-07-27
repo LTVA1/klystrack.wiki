@@ -212,7 +212,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `f3xx` 🔴 | set CSM timer finetune (xx / 256 semitones up from note) |
 | `f1xx` 🔴 | CSM timer portamento up |
 | `f2xx` 🔴 | CSM timer portamento down |
-| `fb00` 🔴 | sets the point where instrument (or FM operator) program jumps when release is triggered. In pattern does nothing. |
+| `fb00` 🔴⬤ | sets the point where instrument (or FM operator) program jumps when release is triggered. In pattern does nothing. |
 | `fd00` ⬤ | loop begin |
 | `fexx` ⬤ | loop to previous "fd00" xx times. In `fe00` case it becomes an infinite loop |
 | `ffxx` ⬤ | go to step xx (leftmost number column in instrument macro) |
