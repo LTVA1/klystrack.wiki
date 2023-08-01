@@ -202,7 +202,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0e8x` 🔴 | Wave end point up (fine) |
 | `0efx` 🔴 | Wave end point down (fine) |
 | `4bxx` 🔴 | Same as `5xxx` but for FM modulator. |
-| `70xx` 🔴 | Same as `exxx` but for FM modulator. |
+| `70xx` 🔴 | Same as `e0xx` but for FM modulator. |
 | `4exx` 🔴 | FM wave start point up |
 | `4fxx` 🔴 | FM wave start point down |
 | `343x` 🔴 | FM wave start point up (fine) |
