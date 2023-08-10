@@ -21,8 +21,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `30xx` 🔴 | set noise note (in fixed pitch mode). The note is absolute and is not affected by vibrato/instrument base note/slide/arpeggio/etc but is affected by 1/4th frequency divider. Useful for AY-like instruments where noise pitch is independent from tone generator. |
 | `93xx` 🔴 | set pitch detune. `9300` means -1 semitone, `93ff` means +254/256th of semitone. The effect still works no matter what you do afterwards (e.g. portamento, arpeggio etc.), and new note trigger does not reset it. `9380` sets 0 detune so it can be used to switch off whatever detune you set up earlier. |
 | `40xx` | set absolute arpeggio note (final played note = absolute arpeggio note + vibrato etc.) |
-| `01xx` | portamento up (note fraction: `0101` means 4/256th of semitone up each tick) |
-| `02xx` | portamento down (note fraction: `0201` means 4/256th of semitone down each tick) |
+| `01xx` | portamento up (note fraction: `0101` means 4/256th of semitone up each tick). In klystrack-plus effect has memory: you start it by typing `01xx` and it will continue until it hits `0100`. |
+| `02xx` | portamento down (note fraction: `0201` means 4/256th of semitone down each tick). In klystrack-plus effect has memory: you start it by typing `02xx` and it will continue until it hits `0200`. |
 | `03xx` | slide to note with speed xx (note fraction: `xx`/256th of semitone each tick) |
 | `96xy` 🔴 | slide `y` semitones up with speed `x` (note fraction: `x`/4th of semitone each tick) |
 | `97xy` 🔴 | slide `y` semitones down with speed `x` (note fraction: `x`/4th of semitone each tick) |
@@ -54,10 +54,10 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `79xx` 🔴 | set panbrello depth |
 | `7fxx` 🔴 | set FM modulator vibrato depth |
 | `e2xx` 🔴 | set FM modulator tremolo depth |
-| `07xx` | pulse width down |
-| `08xx` | pulse width up |
+| `07xx` | pulse width down. In klystrack-plus effect has memory: you start it by typing `07xx` and it will continue until it hits `0700`. |
+| `08xx` | pulse width up. In klystrack-plus effect has memory: you start it by typing `08xx` and it will continue until it hits `0800`. |
 | `09xx` | set pulse width |
-| `0axy` | Fade volume up by x, down by y |
+| `0axy` | Fade volume up by x, down by y. In klystrack-plus effect has memory: you start it by typing `0Axy` and it will continue until it hits `0A00`. |
 | `4axy` 🔴 | Fade FM modulator volume up by x, down by y |
 | `0bxx` | set waveform. xx is a hex number, 7 lower bits of which are controlling different waves: `SINE WAVE LFSR S T P N`, where `SINE` is sine wave, `WAVE` is wavetable entry (wavetable/sample), `LFSR` is POKEY LFSR (sometimes called "distortion"), `S` is sawtooth wave, `T` is triangle wave, `P` is pulse wave, `N` is noise. So to enable only noise you use `0b01`, to disable all waves you use `0b00`, for sine only you use `0b40`, for sine + triangle + pulse you use `0b46` etc. |
 | `0e5x` 🔴 | set noise mode (1 = 1-bit, 2 = metal, 4 = fixed pitch, 6 = 2 + 4 = metal + fixed pitch etc.) |
@@ -108,8 +108,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `1fxx` | set play rate to xx (`0x00XX` in klystrack-plus) |
 | `43xx` 🔴 | set play rate higher byte to xx (`0xXX00`). Note that rate is capped at 44100 so if your desired value (desired higher byte + current lower byte) is bigger it won't be set. |
 | `2e5x` 🔴 | toggle filter (`2e50` disables filter, `2e51`-`2e5f` enables filter). Mostly added for `.fzt` modules correct import. |
-| `21xx` | filter cutoff up |
-| `22xx` | filter cutoff down |
+| `21xx` | filter cutoff up. In klystrack-plus effect has memory: you start it by typing `21xx` and it will continue until it hits `2100`. |
+| `22xx` | filter cutoff down. In klystrack-plus effect has memory: you start it by typing `22xx` and it will continue until it hits `2200`. |
 | `29xx` | set cutoff |
 | `2axx` | set resonance |
 | `91xx` 🔴 | resonance up |
