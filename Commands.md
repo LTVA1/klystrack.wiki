@@ -10,6 +10,8 @@ Commands that are only in klystrack-plus are marked with 🔴. Commands that can
 
 Loop commands for instrument/FM op program support nested loops, max nestedness level is 4.
 
+Commands with memory work as described only in pattern. In instrument / FM op program they work only in their respective step as it was before.
+
 _`xx`, `yy`, `zz` = parameter to command_
 
 | **Command** | **Description** |
