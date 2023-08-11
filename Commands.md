@@ -240,10 +240,10 @@ The volume column can be used to trigger some commands in addition to setting th
 
 | **Command** | **Description** |
 |:------------|:----------------|
-| `Dx` | Fade volume down (same as command `0a0x`) |
-| `Ux` | Fade volume up (same as command `0ax0`) |
-| `Rx` | Fade panning right |
-| `Lx` | Fade panning left |
+| `Dx` | Fade volume down (same as command `0a0x`). In klystrack-plus does not have memory, unlike `0Axy` command. |
+| `Ux` | Fade volume up (same as command `0ax0`). In klystrack-plus does not have memory, unlike `0Axy` command. |
+| `Rx` | Fade panning right. In klystrack-plus does not have memory, unlike `19xx` command. |
+| `Lx` | Fade panning left. In klystrack-plus does not have memory, unlike `17xx` command. |
 | `Px` | Set panning (around 7-8 is center, F is right, 0 is left) |
 | `sx` 🔴 | Fine fade volume down |
 | `wx` 🔴 | Fine fade volume up (`x` is `1` to `f`, if you enter `x` as `0` the command becomes just the volume `80`) |
