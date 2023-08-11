@@ -99,9 +99,9 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `10xy` | set external arpeggio notes (used with 00f0 and 00f1 in the program) |
 | `11xx` | portamento up by one semitone |
 | `12xx` | portamento down by one semitone |
-| `17xx` | slide panning to left by xx |
-| `18xx` | set stereo panning to xx, 0 = left, 64 = center, 128 = right (0 = left, 128 = center, 255 = right in klystrack-plus) |
-| `19xx` | slide panning to right by xx |
+| `17xx` | slide panning to left by xx. In klystrack-plus effect has memory: you start it by typing `17xx` and it will continue until it hits `1700`. |
+| `18xx` | set stereo panning to xx, 0 = left, 64 (0x40) = center, 128 (0x80) = right (0 = left, 128 (0x80) = center, 255 (0xff) = right in klystrack-plus) |
+| `19xx` | slide panning to right by xx. In klystrack-plus effect has memory: you start it by typing `19xx` and it will continue until it hits `1900`. |
 | `2e9x` 🔴 | fine panning slide to left |
 | `2eax` 🔴 | fine panning slide to right |
 | `1axx` | fade global volume, works similar to `0axx` |
