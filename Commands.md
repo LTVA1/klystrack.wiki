@@ -65,6 +65,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0e5x` 🔴 | set noise mode (1 = 1-bit, 2 = metal, 4 = fixed pitch, 6 = 2 + 4 = metal + fixed pitch etc.) |
 | `0cxx` | set volume (obeys `RELATIVE` flags in instrument/FM op editor) |
 | `76xx` 🔴 | set absolute volume (does not obey `RELATIVE` flags in instrument/FM op editor). Use with caution when ruling FM ops from main instrument program, because even the ops that are silent will be enabled! To avoid this, disable all waveforms for FM ops which you want to be silent in any case. |
+| `94xx` 🔴 | set program volume (from instrument program; relative to current volume) |
 | `37xx` 🔴 | Set volume key scaling level (00 = off) |
 | `38xx` 🔴 | Set FM modulator volume key scaling level (00 = off) |
 | `3cxx` 🔴 | Set envelope key scaling level (00 = off) |
