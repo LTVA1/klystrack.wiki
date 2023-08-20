@@ -196,22 +196,22 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `9bxx` 🔴 | set local sample (if present) |
 | `5xxx` | start wavetable sample at offset xxx (0-fff, 0-100% of sample length). In klystrack-plus, if wave is looped, this command sets starting point from which sample will loop at every its cycle, in pingpong mode it will change playback direction at this point instead of "begin" point set in wavetable window. |
 | `e0xx` 🔴 | Set wave end point. If wave is looped, this command sets ending point up to which sample will loop at every its cycle, in pingpong mode it will change playback direction at this point instead of "end" point set in wavetable window. `e000` means that sample ends where it should (e.g. if sample is 256 steps long and "end" is set at 255), `e040` means that sample playback stops at 75% point, `e080` means only first half is played etc. |
-| `44xx` 🔴 | Wave start point up |
-| `45xx` 🔴 | Wave start point down |
+| `44xx` 🔴 | Wave start point up. Has memory: you start slide with `44xx` and end it with `4400`. |
+| `45xx` 🔴 | Wave start point down. Has memory: you start slide with `45xx` and end it with `4500`. |
 | `0e6x` 🔴 | Wave start point up (fine). All these "fine" commands give you 65535 discrete steps for the offset or end point. |
 | `0e7x` 🔴 | Wave start point down (fine) |
-| `46xx` 🔴 | Wave end point up (further from end) |
-| `47xx` 🔴 | Wave end point down (closer to end) |
+| `46xx` 🔴 | Wave end point up (further from end). Has memory: you start slide with `46xx` and end it with `4600`. |
+| `47xx` 🔴 | Wave end point down (closer to end). Has memory: you start slide with `47xx` and end it with `4700`. |
 | `0e8x` 🔴 | Wave end point up (fine) |
 | `0efx` 🔴 | Wave end point down (fine) |
 | `4bxx` 🔴 | Same as `5xxx` but for FM modulator. |
 | `70xx` 🔴 | Same as `e0xx` but for FM modulator. |
-| `4exx` 🔴 | FM wave start point up |
-| `4fxx` 🔴 | FM wave start point down |
+| `4exx` 🔴 | FM wave start point up. Has memory: you start slide with `4exx` and end it with `4e00`. |
+| `4fxx` 🔴 | FM wave start point down. Has memory: you start slide with `4fxx` and end it with `4f00`. |
 | `343x` 🔴 | FM wave start point up (fine) |
 | `344x` 🔴 | FM wave start point down (fine) |
-| `71xx` 🔴 | FM wave end point up |
-| `72xx` 🔴 | FM wave end point down |
+| `71xx` 🔴 | FM wave end point up. Has memory: you start slide with `71xx` and end it with `7100`. |
+| `72xx` 🔴 | FM wave end point down. Has memory: you start slide with `72xx` and end it with `7200`. |
 | `345x` 🔴 | FM wave end point up (fine) |
 | `346x` 🔴 | FM wave end point down (fine) |
 | `6xxx` | set fine cutoff frequency (0-fff) |
