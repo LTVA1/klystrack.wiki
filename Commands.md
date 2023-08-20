@@ -16,8 +16,8 @@ _`xx`, `yy`, `zz` = parameter to command_
 
 | **Command** | **Description** |
 |:------------|:----------------|
-| `00xx` | set arpeggio note (final played note = played note + arpeggio note + vibrato etc.). Used as `00xy` in pattern when multiosc is enabled to set notes for full chord: 1st note is the actual note in pattern, 2nd note is 1st + x, 3rd note is 1st + y. |
-| `23xx` 🔴 | set arpeggio note (final played note = played note + arpeggio note + vibrato etc.) but unlike `00xx` it goes `xx` semitones down. Added mostly because arpeggio macros in trackers like FamiTracker allow for negative pitch shifts. |
+| `00xx` | set arpeggio note (final played note = played note + arpeggio note + vibrato + finetune (set pitch detune command) etc.). Used as `00xy` in pattern when multiosc is enabled to set notes for full chord: 1st note is the actual note in pattern, 2nd note is 1st + x, 3rd note is 1st + y. |
+| `23xx` 🔴 | set arpeggio note (final played note = played note + arpeggio note + vibrato + finetune (set pitch detune command) etc.) but unlike `00xx` it goes `xx` semitones down. Added mostly because arpeggio macros in trackers like FamiTracker allow for negative pitch shifts. |
 | `74xx` 🔴 | set 1st external arpeggio note. If multiosc is enabled sets 2nd chord note from pattern (1st chord note is the actual note in pattern). 2nd note = 1st note + xx. |
 | `75xx` 🔴 | set 2nd external arpeggio note. If multiosc is enabled sets 3rd chord note from pattern. 3rd note = 1st note + xx. |
 | `30xx` 🔴 | set noise note (in fixed pitch mode). The note is absolute and is not affected by vibrato/instrument base note/slide/arpeggio/etc but is affected by 1/4th frequency divider. Useful for AY-like instruments where noise pitch is independent from tone generator. |
