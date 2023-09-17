@@ -37,7 +37,7 @@ Envelope timings may differ, they are imported with minimum difference search al
 
 If klystrack freezes for more then 10-15 seconds during import, it means that it crashed because (most likely) file is corrupt.
 
-`.eft` files are supported, vut support is very limited. Most likely klystrack will crash while trying to import them (the reason is because I don't have the most recent E-FamiTracker source code to use it as a reference).
+`.eft` files are supported, but support is very limited. Most likely klystrack will crash while trying to import them (the reason is because I don't have the most recent E-FamiTracker source code to use it as a reference).
 
 Instrument copies are created if instrument is used on different channels (e.g. pulse, triangle, noise, DPCM). Cross-chip instruments supported for VRC6.
 
