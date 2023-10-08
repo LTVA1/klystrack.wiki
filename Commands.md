@@ -112,6 +112,9 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `43xx` 🔴 | set play rate higher byte to xx (`0xXX00`). Note that rate is capped at 44100 so if your desired value (desired higher byte + current lower byte) is bigger it won't be set. |
 | `2e5x` 🔴 | toggle filter (`2e50` disables filter, `2e51`-`2e5f` enables filter). Mostly added for `.fzt` modules correct import. |
 | `34ex` 🔴 | toggle phase reset timer (`34e0` disables timer, `34e1`-`34ef` enables timer on tick `x`). |
+| `e30x` 🔴 | toggle ring modulaton (`34e0` disables ring modulaton, `34e1`-`34ef` enables ring modulaton on tick `x`). |
+| `e31x` 🔴 | toggle hard sync (`34e0` disables hard sync, `34e1`-`34ef` enables hard sync on tick `x`). |
+| `e32x` 🔴 | toggle FX bus (`34e0` disables FX bus for current channel, `34e1`-`34ef` enables FX bus on tick `x`). |
 | `21xx` | filter cutoff up. In klystrack-plus effect has memory: you start it by typing `21xx` and it will continue until it hits `2100`. |
 | `22xx` | filter cutoff down. In klystrack-plus effect has memory: you start it by typing `22xx` and it will continue until it hits `2200`. |
 | `29xx` | set cutoff |
