@@ -228,11 +228,11 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `0e4x` 🔴 | Set exponential settings (1 is volume, 2 is attack, 4 is decay, 8 is release, if want to set volume and attack do 8 + 1 = 9, if want to disable only decay and keep others on do 11 etc., these are bits of hex number) |
 | `34cx` 🔴 | Set FM modulator exponential settings (as above) |
 | `f0xx` 🔴 | set CSM timer note |
-| `f3xx` 🔴 | set CSM timer finetune (`(xx - 128) / 256` semitones up from note) |
+| `f3xx` 🔴 | set CSM timer finetune (`xx / 256` semitones up from note) |
 | `f1xx` 🔴 | CSM timer portamento up |
 | `f2xx` 🔴 | CSM timer portamento down |
 | `f4xx` 🔴 | set phase reset timer note |
-| `f7xx` 🔴 | set phase reset timer finetune (`(xx - 128) / 256` semitones up from note) |
+| `f7xx` 🔴 | set phase reset timer finetune (`xx / 256` semitones up from note) |
 | `f5xx` 🔴 | phase reset timer portamento up |
 | `f6xx` 🔴 | phase reset timer portamento down |
 | `fb00` 🔴⬤ | sets the point where instrument (or FM operator) program jumps when release is triggered. In pattern does nothing. |
