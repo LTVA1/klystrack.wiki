@@ -221,7 +221,7 @@ _`xx`, `yy`, `zz` = parameter to command_
 | `6xxx` | set fine cutoff frequency (0-fff) |
 | `7dxx` | restart instrument program |
 | `8xxx` 🔴 | set fine pulse width (0-fff) |
-| `7c00` | trigger release |
+| `7cxx` | trigger release |
 | `7300` 🔴 | trigger instrument program release (if `fb00` is present in instrument program) |
 | `4d00` 🔴 | trigger FM carrier release |
 | `4c00` 🔴 | trigger FM modulator release |
